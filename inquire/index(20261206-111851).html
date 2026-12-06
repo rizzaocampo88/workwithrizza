@@ -1,0 +1,1842 @@
+<!doctype html>
+
+<html>
+    <head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src https://script.google.com https://script.googleusercontent.com https://ipapi.co; media-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data: blob:; form-action 'none'; base-uri 'none'"><script>
+(() => {
+  const endpoint = 'https://script.google.com/macros/s/AKfycbwldP8L9QNgu4T5LuIHzdVtzRYW_7VeZI7w5l9a6rhUK1rMxueHC5btC7A6yvInAFWOCw/exec';
+  const actions = ['beginInquiry', 'verifyInquiry', 'finishInquiry', 'submitInquiry',
+    'submitAiInquiry', 'findDomains', 'getLocalizedPricing'];
+
+  async function call(action, args) {
+    let response;
+    try {
+      response = await fetch(endpoint, {
+        method: 'POST',
+        headers: {'Content-Type': 'text/plain;charset=UTF-8'},
+        body: JSON.stringify({action, args}),
+        credentials: 'omit',
+        redirect: 'follow'
+      });
+    } catch (error) {
+      throw new Error('Could not reach the inquiry service. Please try again.');
+    }
+
+    const result = await response.json().catch(() => null);
+    if (!response.ok || !result || typeof result.ok !== 'boolean') {
+      throw new Error('The inquiry service is temporarily unavailable.');
+    }
+    if (!result.ok) throw new Error(result.error);
+    return result.data;
+  }
+
+  function requestChain(success = () => {}, failure = console.error) {
+    const actionsForRequest = Object.fromEntries(actions.map(action => [
+      action,
+      (...args) => { call(action, args).then(success, failure); }
+    ]));
+    return {
+      ...actionsForRequest,
+      withSuccessHandler: callback => requestChain(callback, failure),
+      withFailureHandler: callback => requestChain(success, callback)
+    };
+  }
+
+  window.google = {script: {get run() { return requestChain(); }}};
+})();
+</script>
+        
+        <meta content="width=device-width,initial-scale=1" name="viewport" />
+        <style>
+            * {
+                box-sizing: border-box;
+            }
+            body {
+                background: #0f172a;
+                color: #e2e8f0;
+                font: 16px system-ui;
+                margin: 0;
+            }
+            main {
+                max-width: 760px;
+                margin: auto;
+                padding: 28px 18px;
+            }
+            h1 {
+                font-size: clamp(30px, 6vw, 48px);
+                line-height: 1.1;
+            }
+            small,
+            p {
+                color: #aabbd0;
+            }
+            section {
+                background: #1e293b;
+                border: 1px solid #334155;
+                border-radius: 18px;
+                padding: 24px;
+                margin: 20px 0;
+            }
+            label {
+                display: block;
+                margin: 16px 0 6px;
+            }
+            input:not([type="checkbox"]):not([type="radio"]),
+            select,
+            textarea {
+                width: 100%;
+                background: #0f172a;
+                color: #f1f5f9;
+                border: 1px solid #475569;
+                border-radius: 8px;
+                padding: 12px;
+                font: inherit;
+            }
+            textarea {
+                min-height: 80px;
+            }
+            button {
+                background: #2dd4bf;
+                color: #0f172a;
+                border: 0;
+                border-radius: 9px;
+                padding: 13px 22px;
+                font: 600 16px system-ui;
+                cursor: pointer;
+            }
+            button:disabled {
+                opacity: 0.5;
+            }
+            button.secondary {
+                background: #334155;
+                color: white;
+            }
+            progress {
+                width: 100%;
+                accent-color: #2dd4bf;
+            }
+            .nav {
+                display: flex;
+                justify-content: space-between;
+                gap: 12px;
+            }
+            .choice {
+                margin: 9px 0;
+            }
+            .notice {
+                color: #fcd34d;
+                font-size: 14px;
+                margin-left: 24px;
+            }
+            [hidden] {
+                display: none !important;
+            }
+            .options {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 8px;
+            }
+            .options .choice {
+                margin: 0;
+                min-width: 0;
+            }
+            .options .choice label {
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                border: 1px solid #475569;
+                border-radius: 9px;
+                padding: 10px;
+                margin: 0;
+                height: 100%;
+                cursor: pointer;
+                overflow-wrap: anywhere;
+            }
+            .options .choice label:has(input:checked) {
+                border-color: #2dd4bf;
+                background: #134e4a;
+            }
+            .options input {
+                flex-shrink: 0;
+            }
+            .tag {
+                color: #5eead4;
+            }
+            .contactRow {
+                display: flex;
+                gap: 5px;
+                margin: 8px 0;
+            }
+            .contactRow button {
+                flex: 1;
+                min-width: 0;
+                padding: 9px 3px;
+                font-size: clamp(10px, 2.8vw, 14px);
+            }
+            dialog {
+                background: #1e293b;
+                color: #e2e8f0;
+                border: 1px solid #475569;
+                border-radius: 12px;
+                max-width: 90vw;
+            }
+            dialog::backdrop {
+                background: #0009;
+            }
+            .priceTable {
+                width: 100%;
+                border-collapse: collapse;
+                font-size: 13px;
+            }
+            .priceTable td,
+            .priceTable th {
+                padding: 8px 4px;
+                border-bottom: 1px solid #334155;
+                text-align: left;
+                overflow-wrap: anywhere;
+            }
+            .priceTable a {
+                color: #2dd4bf;
+            }
+            main {
+                overflow-wrap: anywhere;
+            }
+            input,
+            select,
+            textarea {
+                max-width: 100%;
+                min-width: 0;
+            }
+            textarea {
+                resize: vertical;
+            }
+            button,
+            .options .choice label {
+                min-height: 44px;
+            }
+            .nav {
+                flex-wrap: wrap;
+            }
+            .nav button:last-child {
+                margin-inline-start: auto;
+            }
+            .contactRow {
+                flex-wrap: wrap;
+                gap: 8px;
+            }
+            .contactRow button {
+                flex: 1 1 7rem;
+                padding: 9px 6px;
+                font-size: 14px;
+            }
+            dialog {
+                width: min(28rem, calc(100% - 24px));
+                max-width: none;
+                max-height: calc(100% - 24px);
+                overflow: auto;
+                overflow-wrap: anywhere;
+            }
+            dialog button {
+                margin-block: 4px;
+                margin-inline-end: 6px;
+            }
+            dialog .contactRow button {
+                margin: 0;
+            }
+            .tableScroll {
+                overflow-x: auto;
+            }
+            .tableScroll .priceTable {
+                min-width: 24rem;
+            }
+            @media (max-width: 600px) {
+                main {
+                    padding: 20px 14px;
+                }
+                section {
+                    margin: 16px 0;
+                    padding: 16px;
+                }
+                h2 {
+                    font-size: 1.25rem;
+                }
+                .options {
+                    grid-template-columns: minmax(0, 1fr);
+                }
+                .nav button {
+                    flex: 1 1 8rem;
+                    padding-inline: 12px;
+                }
+                .notice {
+                    margin-left: 0;
+                }
+            }
+
+            .inquiry-cards { display: grid; gap: 16px; margin-top: 24px; }
+            .inquiry-cards section { margin: 0; }
+            .inquiry-cards h2 { margin-top: 0; }
+            .inquiry-back { background: transparent; color: #5eead4; padding-inline: 0; text-decoration: underline; }
+            #ai fieldset { border: 0; padding: 0; margin: 0; min-inline-size: 0; }
+            #ai legend { font-weight: 700; padding: 0; }
+            #ai .disclaimer { border-left: 3px solid #2dd4bf; padding-left: 12px; margin: 24px 0; }
+            #ai .disclaimer p { margin: 6px 0; }
+            #quote { width: 100%; }
+            @media (max-width: 640px) { .inquiry-cards button { width: 100%; } }
+        </style>
+    <style>main{max-width:880px} .inquiry-cards{display:grid!important;grid-template-columns:1fr!important} :focus-visible{outline:2px solid #5eead4;outline-offset:3px}</style><style>.preview-nav{border-bottom:1px solid #334155;padding:1rem max(16px,4vw)} .preview-nav .wrap,.preview-nav nav{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:space-between}.preview-nav a{color:#e2e8f0;text-decoration:none}.preview-nav .preview-primary{color:#a5e3db;text-decoration:underline}.preview-note{padding:0 18px;max-width:880px;margin:1rem auto}</style><title>Request a Website, SEO or AI Automation Quote | Work with Rizza</title><meta name="description" content="Tell me what you’re building or what’s slowing your team down. Choose a website and SEO inquiry or an AI and automation inquiry to get started."><link rel="canonical" href="https://workwithrizza.com/inquire/"></head>
+    <body><header class="preview-nav"><div class="container wrap py-3 d-flex flex-wrap align-items-center justify-content-between gap-2"><a class="fw-bold text-decoration-none text-light" href="../">Work with Rizza</a><nav aria-label="Main navigation" class="d-flex align-items-center flex-wrap gap-1"><a class="navitem" href="../">Work with Me</a><a class="navitem" href="../portfolio/">My Work</a><a class="navitem" href="../ai-assistant/">AI &amp; Site Info</a><a data-inquiry-chirp class="preview-primary" href="./" aria-current="page">Send an Inquiry</a></nav></div></header>
+
+        <main>
+<div id="home" class="view">
+<h1 tabindex="-1">Let’s talk about your project</h1>
+<p>Choose the service you need and tell me a little about your business.</p>
+<div class="inquiry-cards">
+<section class="card"><h2>Website, SEO &amp; Digital Services</h2><p>Build or improve your website, get help with technical SEO, or request social media management.</p><button type="button" data-inquiry-view="website">Request a Website or SEO Quote</button></section>
+<section class="card"><h2>AI &amp; Automation Services</h2><p>Automate repetitive tasks, integrate AI with your tools, or build custom agents and business systems.</p><button type="button" data-inquiry-view="ai">Request an AI &amp; Automation Quote</button></section>
+</div></div>
+<div id="ai" class="view" hidden>
+<button type="button" class="inquiry-back" data-inquiry-view="home">Back to service choices</button>
+<h1 tabindex="-1">AI &amp; Automation Inquiry</h1>
+<p>Tell me what you’d like to automate or build. After you submit, look for a confirmation email.</p>
+<section><form id="ai-form">
+<fieldset><legend>Which services are you interested in?</legend><p>Select all that apply.</p>
+<label><input type="checkbox" name="services" value="AI Workflow &amp; Automation"> AI Workflow &amp; Automation</label>
+<label><input type="checkbox" name="services" value="AI Agent Skills Development"> AI Agent Skills Development</label>
+<label><input type="checkbox" name="services" value="AI Integration"> AI Integration</label>
+<label><input type="checkbox" name="services" value="Business Process Automation"> Business Process Automation</label>
+<label><input type="checkbox" name="services" value="Custom AI-Powered Business Systems"> Custom AI-Powered Business Systems</label>
+</fieldset>
+<h2>About your project</h2>
+<label for="project">What would you like to automate or improve?</label><textarea id="project" name="project" required></textarea>
+<label for="tools">Tools you currently use</label><input id="tools" name="tools">
+<label for="outcome">What outcome do you want?</label><input id="outcome" name="outcome">
+<label for="timeline">Timeline</label><select id="timeline" name="timeline"><option value="">Select a timeline</option><option>Within a month</option><option>1–3 months</option><option>Flexible</option></select>
+<label for="ai-budget">Estimated budget and currency</label><input id="ai-budget" name="budget">
+<h2>Contact details</h2>
+<label for="full-name">Full name</label><input id="full-name" name="name" required autocomplete="name">
+<label for="business">Business name</label><input id="business" name="business" required autocomplete="organization">
+<label for="email-address">Email address</label><input id="email-address" name="email" required type="email" autocomplete="email">
+<div class="disclaimer"><strong>AI tools and subscriptions</strong><p>Please provide access to any AI tools, agents, or platforms your project requires. If you don’t already have access, you’ll need to purchase the required subscriptions or credits. These costs are separate from my service fee.</p></div>
+<div hidden aria-hidden="true"><input name="trap" tabindex="-1" autocomplete="off"></div>
+<button type="submit" id="quote">Request a Quote</button>
+<p id="ai-submission-status" role="status" aria-live="polite" hidden></p>
+</form></section></div>
+
+<div id="website" hidden>
+<button type="button" class="inquiry-back" data-inquiry-view="home">Back to service choices</button>
+            <small>WEB DESIGN · DEVELOPMENT · SEO</small>
+            <h1>Your next website starts here.</h1>
+            <p>Request a free personalized quotation within 24 hours.</p>
+            <p class="tag">✓ Free inquiry ✓ 6 months complimentary standard SEO</p>
+            <div id="counter">Step 1 of 5</div>
+            <progress id="progress" max="5" value="1"></progress>
+            <form id="form">
+                <div id="steps">
+                    <section data-step="0">
+                        <h2>Client &amp; business information</h2>
+                        <label for="name">Full name *</label
+                        ><input id="name" name="name" required="" type="text" /><label for="email"
+                            >Email address *</label
+                        ><input id="email" name="email" required="" type="email" /><label for="contact"
+                            >Contact # *</label
+                        ><input id="contact" name="contact" required="" type="tel" /><small id="countryHint"
+                            >Enter international number, e.g. +63 917 1234567. Country code is editable.</small
+                        >
+                        <div class="contactRow" id="contactApps"></div>
+                        <div id="contactDetails"></div>
+                        <div hidden="" id="preferredRow">
+                            <label>What is the best way to reach you?</label>
+                            <div class="contactRow" id="preferredButtons"></div>
+                        </div>
+                        <dialog id="contactDialog">
+                            <p id="appQuestion"></p>
+                            <div class="contactRow">
+                                <button id="samePhone" type="button">Yes</button
+                                ><button id="differentPhone" type="button">No</button>
+                            </div>
+                            <div hidden="" id="customPhone">
+                                <input id="appNumber" placeholder="&#43;00 000 0000000" /><button
+                                    id="saveApp"
+                                    type="button"
+                                >
+                                    Save
+                                </button>
+                            </div>
+                            <button class="secondary" id="removeApp" type="button">Remove</button
+                            ><button class="secondary" id="cancelApp" type="button">Cancel</button>
+                        </dialog>
+                        <label for="brand">Business / Brand name *</label
+                        ><input id="brand" name="brand" required="" type="text" /><label for="industry"
+                            >Industry *</label
+                        ><select id="industry" name="industry" required="">
+                            <option value="">Select</option>
+                            <option>F&amp;B Industry (Restaurant, Café, Bakery, etc.)</option>
+                            <option>Consulting (IT, HR, Recruitment, etc.)</option>
+                            <option>Finance, Banking &amp; Insurance</option>
+                            <option>General Services &amp; Labor</option>
+                            <option>Professional Services (Doctor, Lawyer, Accountant, etc.)</option>
+                            <option>Retail &amp; E-commerce</option>
+                            <option>Construction &amp; Engineering</option>
+                            <option>Real Estate</option>
+                            <option>Education &amp; Training</option>
+                            <option>Travel &amp; Hospitality</option>
+                            <option>Health, Beauty &amp; Wellness</option>
+                            <option>Manufacturing &amp; Distribution</option>
+                            <option>Transportation &amp; Logistics</option>
+                            <option>Music &amp; Entertainment (Beat Maker, Musician, Pianist, Producer, etc.)</option>
+                            <option>Personal Brand / Portfolio</option>
+                            <option>Other</option>
+                        </select>
+                        <div hidden="" id="otherIndustry">
+                            <label for="industryOther">Specify industry</label
+                            ><input id="industryOther" name="industryOther" type="text" />
+                        </div>
+                        <label for="services">Products or services *</label
+                        ><textarea id="services" name="services" required=""></textarea>
+                    </section>
+                    <section data-step="1" hidden="">
+                        <h2>Business direction &amp; goals</h2>
+                        <label for="audience">Target audience *</label
+                        ><textarea id="audience" name="audience" required=""></textarea
+                        ><label for="market">Target market</label
+                        ><select id="market" name="market">
+                            <option value="">Select</option>
+                            <option>Local</option>
+                            <option>Nationwide – Philippines</option>
+                            <option>International</option></select
+                        ><label for="locations">Target locations</label
+                        ><input id="locations" name="locations" type="text" /><label
+                            >Goals for the next six months</label
+                        >
+                        <div class="options">
+                            <div class="choice">
+                                <label
+                                    ><input name="goals" type="checkbox" value="Online presence" /> Online
+                                    presence</label
+                                >
+                            </div>
+                            <div class="choice">
+                                <label
+                                    ><input name="goals" type="checkbox" value="Brand awareness" /> Brand
+                                    awareness</label
+                                >
+                            </div>
+                            <div class="choice">
+                                <label><input name="goals" type="checkbox" value="Inquiries" /> Inquiries</label>
+                            </div>
+                            <div class="choice">
+                                <label><input name="goals" type="checkbox" value="Bookings" /> Bookings</label>
+                            </div>
+                            <div class="choice">
+                                <label><input name="goals" type="checkbox" value="Sales" /> Sales</label>
+                            </div>
+                            <div class="choice">
+                                <label
+                                    ><input name="goals" type="checkbox" value="Search visibility" /> Search
+                                    visibility</label
+                                >
+                            </div>
+                            <div class="choice">
+                                <label><input name="goals" type="checkbox" value="Other" /> Other</label>
+                            </div>
+                        </div>
+                        <label for="target">Specific business target (optional)</label
+                        ><textarea id="target" name="target"></textarea>
+                        <h3>Search visibility</h3>
+                        <p class="tag">
+                            Google Search Optimization (SEO) — FREE for 6 months after launch. Scope confirmed in
+                            quotation.
+                        </p>
+                        <label>Additional services</label>
+                        <div class="options">
+                            <div class="choice">
+                                <label
+                                    ><input name="seo" type="checkbox" value="Google Maps / Local SEO" /> Google Maps /
+                                    Local SEO</label
+                                >
+                            </div>
+                            <div class="choice">
+                                <label
+                                    ><input
+                                        name="seo"
+                                        type="checkbox"
+                                        value="AI Search Optimization (GEO / AEO / LLMO)"
+                                    />
+                                    AI Search Optimization (GEO / AEO / LLMO)</label
+                                >
+                            </div>
+                            <div class="choice">
+                                <label
+                                    ><input name="seo" type="checkbox" value="Continued SEO after six months" />
+                                    Continued SEO after six months</label
+                                >
+                            </div>
+                            <div class="choice">
+                                <label
+                                    ><input name="seo" type="checkbox" value="Need recommendations" /> Need
+                                    recommendations</label
+                                >
+                            </div>
+                        </div>
+                        <div class="notice" hidden="" id="seoNotice">
+                            This service has an additional cost. We’ll discuss the details during consultation.
+                        </div>
+                        <small
+                            >• Google Maps / Local SEO — Helps customers find your business in local searches and Google
+                            Maps.<br />• GEO / AEO / LLMO — Helps improve visibility in AI-powered searches and
+                            generated answers.</small
+                        >
+                    </section>
+                    <section data-step="2" hidden="">
+                        <h2>Website requirements</h2>
+                        <label for="type">Website type *</label
+                        ><select id="type" name="type" required="">
+                            <option value="">Select</option>
+                            <option>Business website</option>
+                            <option>Personal / portfolio</option>
+                            <option>Booking website</option>
+                            <option>Online store</option>
+                            <option>Landing page</option>
+                            <option>Redesign</option>
+                            <option>Social Media Management Only</option>
+                            <option>Need recommendations</option>
+                        </select>
+                        <div hidden="" id="socialOnly">
+                            <label>Platforms</label>
+                            <div class="options">
+                                <div class="choice">
+                                    <label><input name="social" type="checkbox" value="Facebook" /> Facebook</label>
+                                </div>
+                                <div class="choice">
+                                    <label><input name="social" type="checkbox" value="Instagram" /> Instagram</label>
+                                </div>
+                                <div class="choice">
+                                    <label><input name="social" type="checkbox" value="TikTok" /> TikTok</label>
+                                </div>
+                                <div class="choice">
+                                    <label><input name="social" type="checkbox" value="LinkedIn" /> LinkedIn</label>
+                                </div>
+                                <div class="choice">
+                                    <label><input name="social" type="checkbox" value="YouTube" /> YouTube</label>
+                                </div>
+                                <div class="choice">
+                                    <label><input name="social" type="checkbox" value="X" /> X</label>
+                                </div>
+                                <div class="choice">
+                                    <label><input name="social" type="checkbox" value="Pinterest" /> Pinterest</label>
+                                </div>
+                                <div class="choice">
+                                    <label><input name="social" type="checkbox" value="Threads" /> Threads</label>
+                                </div>
+                            </div>
+                            <div hidden="" id="socialFacebook">
+                                <label for="urlFacebook">Facebook page URL</label
+                                ><input id="urlFacebook" name="urlFacebook" type="text" />
+                            </div>
+                            <div hidden="" id="socialInstagram">
+                                <label for="urlInstagram">Instagram page URL</label
+                                ><input id="urlInstagram" name="urlInstagram" type="text" />
+                            </div>
+                            <div hidden="" id="socialTikTok">
+                                <label for="urlTikTok">TikTok page URL</label
+                                ><input id="urlTikTok" name="urlTikTok" type="text" />
+                            </div>
+                            <div hidden="" id="socialLinkedIn">
+                                <label for="urlLinkedIn">LinkedIn page URL</label
+                                ><input id="urlLinkedIn" name="urlLinkedIn" type="text" />
+                            </div>
+                            <div hidden="" id="socialYouTube">
+                                <label for="urlYouTube">YouTube page URL</label
+                                ><input id="urlYouTube" name="urlYouTube" type="text" />
+                            </div>
+                            <div hidden="" id="socialX">
+                                <label for="urlX">X page URL</label><input id="urlX" name="urlX" type="text" />
+                            </div>
+                            <div hidden="" id="socialPinterest">
+                                <label for="urlPinterest">Pinterest page URL</label
+                                ><input id="urlPinterest" name="urlPinterest" type="text" />
+                            </div>
+                            <div hidden="" id="socialThreads">
+                                <label for="urlThreads">Threads page URL</label
+                                ><input id="urlThreads" name="urlThreads" type="text" />
+                            </div>
+                            <label for="otherSocial">Other platform URLs (optional)</label
+                            ><textarea id="otherSocial" name="otherSocial"></textarea>
+                            <p>Other platforms such as Reddit, Xbox, Twitch or Discord.</p>
+                            <label for="socialWork">What work do you need? (optional)</label
+                            ><textarea id="socialWork" name="socialWork"></textarea><label></label>
+                            <div class="options">
+                                <div class="choice">
+                                    <label
+                                        ><input
+                                            name="socialMeeting"
+                                            type="checkbox"
+                                            value="I’m undecided. Let’s discuss this during a meeting."
+                                        />
+                                        I’m undecided. Let’s discuss this during a meeting.</label
+                                    >
+                                </div>
+                            </div>
+                        </div>
+                        <div hidden="" id="webOnly">
+                            <label for="pageCount">How many pages?</label
+                            ><select id="pageCount" name="pageCount">
+                                <option value="">Select</option>
+                                <option>1 page — Landing page</option>
+                                <option>2–5 pages</option>
+                                <option>6–10 pages</option>
+                                <option>11 or more</option>
+                                <option>Not sure — please recommend</option>
+                            </select>
+                            <div hidden="" id="multiPages">
+                                <label>Which pages would you like?</label>
+                                <div class="options">
+                                    <div class="choice">
+                                        <label><input name="pageTypes" type="checkbox" value="Home" /> Home</label>
+                                    </div>
+                                    <div class="choice">
+                                        <label
+                                            ><input name="pageTypes" type="checkbox" value="About Us" /> About Us</label
+                                        >
+                                    </div>
+                                    <div class="choice">
+                                        <label
+                                            ><input name="pageTypes" type="checkbox" value="Services" /> Services</label
+                                        >
+                                    </div>
+                                    <div class="choice">
+                                        <label
+                                            ><input name="pageTypes" type="checkbox" value="Products" /> Products</label
+                                        >
+                                    </div>
+                                    <div class="choice">
+                                        <label
+                                            ><input name="pageTypes" type="checkbox" value="Contact Us" /> Contact
+                                            Us</label
+                                        >
+                                    </div>
+                                    <div class="choice">
+                                        <label
+                                            ><input name="pageTypes" type="checkbox" value="Booking / Reservations" />
+                                            Booking / Reservations</label
+                                        >
+                                    </div>
+                                    <div class="choice">
+                                        <label
+                                            ><input name="pageTypes" type="checkbox" value="Portfolio / Gallery" />
+                                            Portfolio / Gallery</label
+                                        >
+                                    </div>
+                                    <div class="choice">
+                                        <label
+                                            ><input name="pageTypes" type="checkbox" value="Testimonials / Reviews" />
+                                            Testimonials / Reviews</label
+                                        >
+                                    </div>
+                                    <div class="choice">
+                                        <label
+                                            ><input name="pageTypes" type="checkbox" value="Blog / News" /> Blog /
+                                            News</label
+                                        >
+                                    </div>
+                                    <div class="choice">
+                                        <label><input name="pageTypes" type="checkbox" value="FAQ" /> FAQ</label>
+                                    </div>
+                                    <div class="choice">
+                                        <label
+                                            ><input name="pageTypes" type="checkbox" value="Pricing / Packages" />
+                                            Pricing / Packages</label
+                                        >
+                                    </div>
+                                    <div class="choice">
+                                        <label
+                                            ><input name="pageTypes" type="checkbox" value="Privacy Policy" /> Privacy
+                                            Policy</label
+                                        >
+                                    </div>
+                                    <div class="choice">
+                                        <label
+                                            ><input name="pageTypes" type="checkbox" value="Terms &amp; Conditions" />
+                                            Terms &amp; Conditions</label
+                                        >
+                                    </div>
+                                    <div class="choice">
+                                        <label
+                                            ><input
+                                                name="pageTypes"
+                                                type="checkbox"
+                                                value="Write my own page names"
+                                            />Write my own page names</label
+                                        >
+                                    </div>
+                                </div>
+                            </div>
+                            <div hidden="" id="landingPages">
+                                <label>Which landing page sections?</label>
+                                <div class="options">
+                                    <div class="choice">
+                                        <label
+                                            ><input
+                                                name="landingSections"
+                                                type="checkbox"
+                                                value="Hero / Introduction"
+                                            />
+                                            Hero / Introduction</label
+                                        >
+                                    </div>
+                                    <div class="choice">
+                                        <label
+                                            ><input name="landingSections" type="checkbox" value="About the Business" />
+                                            About the Business</label
+                                        >
+                                    </div>
+                                    <div class="choice">
+                                        <label
+                                            ><input
+                                                name="landingSections"
+                                                type="checkbox"
+                                                value="Products / Services"
+                                            />
+                                            Products / Services</label
+                                        >
+                                    </div>
+                                    <div class="choice">
+                                        <label
+                                            ><input name="landingSections" type="checkbox" value="Pricing / Packages" />
+                                            Pricing / Packages</label
+                                        >
+                                    </div>
+                                    <div class="choice">
+                                        <label
+                                            ><input name="landingSections" type="checkbox" value="Testimonials" />
+                                            Testimonials</label
+                                        >
+                                    </div>
+                                    <div class="choice">
+                                        <label
+                                            ><input name="landingSections" type="checkbox" value="Gallery" />
+                                            Gallery</label
+                                        >
+                                    </div>
+                                    <div class="choice">
+                                        <label><input name="landingSections" type="checkbox" value="FAQ" /> FAQ</label>
+                                    </div>
+                                    <div class="choice">
+                                        <label
+                                            ><input name="landingSections" type="checkbox" value="Contact Form" />
+                                            Contact Form</label
+                                        >
+                                    </div>
+                                    <div class="choice">
+                                        <label
+                                            ><input name="landingSections" type="checkbox" value="Booking" />
+                                            Booking</label
+                                        >
+                                    </div>
+                                    <div class="choice">
+                                        <label
+                                            ><input name="landingSections" type="checkbox" value="Call to Action" />
+                                            Call to Action</label
+                                        >
+                                    </div>
+                                    <div class="choice">
+                                        <label
+                                            ><input name="landingSections" type="checkbox" value="Social Media Links" />
+                                            Social Media Links</label
+                                        >
+                                    </div>
+                                    <div class="choice">
+                                        <label
+                                            ><input
+                                                name="landingSections"
+                                                type="checkbox"
+                                                value="Write my own page names"
+                                            />Write my own page names</label
+                                        >
+                                    </div>
+                                </div>
+                            </div>
+                            <div hidden="" id="pageHelp">
+                                <label for="pageGuidance">Write your page or section names (optional)</label
+                                ><textarea id="pageGuidance" name="pageGuidance"></textarea>
+                            </div>
+                            <label>Features</label>
+                            <div class="options">
+                                <div class="choice">
+                                    <label
+                                        ><input
+                                            name="features"
+                                            type="checkbox"
+                                            value="Company and service information"
+                                        />
+                                        Company and service information</label
+                                    >
+                                </div>
+                                <div class="choice">
+                                    <label
+                                        ><input
+                                            name="features"
+                                            type="checkbox"
+                                            value="Online Booking &amp; Reservations"
+                                        />
+                                        Online Booking &amp; Reservations</label
+                                    >
+                                </div>
+                                <div class="choice">
+                                    <label
+                                        ><input name="features" type="checkbox" value="Contact / inquiry form" />
+                                        Contact / inquiry form</label
+                                    >
+                                </div>
+                                <div class="choice">
+                                    <label
+                                        ><input name="features" type="checkbox" value="Online payments" /> Online
+                                        payments</label
+                                    >
+                                </div>
+                                <div class="choice">
+                                    <label
+                                        ><input name="features" type="checkbox" value="Product catalog" /> Product
+                                        catalog</label
+                                    >
+                                </div>
+                                <div class="choice">
+                                    <label
+                                        ><input name="features" type="checkbox" value="Portfolio / gallery" /> Portfolio
+                                        / gallery</label
+                                    >
+                                </div>
+                                <div class="choice">
+                                    <label
+                                        ><input name="features" type="checkbox" value="Customer reviews" /> Customer
+                                        reviews</label
+                                    >
+                                </div>
+                                <div class="choice">
+                                    <label
+                                        ><input name="features" type="checkbox" value="Blog / news" /> Blog /
+                                        news</label
+                                    >
+                                </div>
+                                <div class="choice">
+                                    <label
+                                        ><input name="features" type="checkbox" value="Social media integration" />
+                                        Social media integration</label
+                                    >
+                                </div>
+                                <div class="choice">
+                                    <label
+                                        ><input name="features" type="checkbox" value="Customer accounts" /> Customer
+                                        accounts</label
+                                    >
+                                </div>
+                            </div>
+                            <div hidden="" id="booking">
+                                <label for="bookingType">Booking type</label
+                                ><select id="bookingType" name="bookingType">
+                                    <option value="">Select</option>
+                                    <option>Manual appointment request</option>
+                                    <option>Calendly — free basic plan; advanced setup may cost extra</option>
+                                    <option>Custom booking calendar — additional cost</option>
+                                    <option>Need recommendations</option></select
+                                ><label for="bookingPayment">Booking payment</label
+                                ><select id="bookingPayment" name="bookingPayment">
+                                    <option value="">Select</option>
+                                    <option>No payment</option>
+                                    <option>Deposit</option>
+                                    <option>Full payment</option>
+                                    <option>Need recommendations</option></select
+                                ><label for="confirmation">Booking confirmation</label
+                                ><select id="confirmation" name="confirmation">
+                                    <option value="">Select</option>
+                                    <option>Manual approval</option>
+                                    <option>Automatic</option>
+                                    <option>Need recommendations</option></select
+                                ><label for="schedule">Scheduling and availability requirements</label
+                                ><textarea id="schedule" name="schedule"></textarea>
+                            </div>
+                            <label for="staff">Who will manage your website after launch?</label
+                            ><select id="staff" name="staff">
+                                <option value="">Select</option>
+                                <option>Developer managed</option>
+                                <option>Owner managed</option>
+                                <option>Both developer and owner</option>
+                            </select>
+                            <div hidden="" id="ownerNotice">
+                                <p>
+                                    After handover, the developer will no longer manage or retain access to your
+                                    website.
+                                </p>
+                            </div>
+                        </div>
+                    </section>
+                    <section data-step="3" hidden="">
+                        <h2>Branding &amp; design</h2>
+                        <label for="brandHelp">Do you need branding or design assistance? *</label
+                        ><select id="brandHelp" name="brandHelp" required="">
+                            <option value="">Select</option>
+                            <option>Yes</option>
+                            <option>No</option>
+                        </select>
+                        <div hidden="" id="brandQuestions">
+                            <label for="branding">Existing branding?</label
+                            ><select id="branding" name="branding">
+                                <option value="">Select</option>
+                                <option>Yes</option>
+                                <option>Partially</option>
+                                <option>No</option>
+                            </select>
+                            <div hidden="" id="brandLink">
+                                <label for="logo">Logo / brand materials link *</label
+                                ><input id="logo" name="logo" required="" type="text" /><label for="guidelines"
+                                    >Do you have brand guidelines?</label
+                                ><select id="guidelines" name="guidelines">
+                                    <option value="">Select</option>
+                                    <option>Yes</option>
+                                    <option>No</option>
+                                </select>
+                            </div>
+                            <label for="tagline">Tagline / slogan</label
+                            ><input id="tagline" name="tagline" type="text" />
+                            <div hidden="" id="noBrand">
+                                <label for="colors">Preferred colors *</label
+                                ><input id="colors" name="colors" required="" type="text" /><label></label>
+                                <div class="options">
+                                    <div class="choice">
+                                        <label
+                                            ><input
+                                                name="createBrand"
+                                                type="checkbox"
+                                                value="Create branding for me — additional cost"
+                                            />
+                                            Create branding for me — additional cost</label
+                                        >
+                                    </div>
+                                </div>
+                            </div>
+                            <label for="style">Design style</label
+                            ><select id="style" name="style">
+                                <option value="">Select</option>
+                                <option>Modern and minimalist</option>
+                                <option>Professional and corporate</option>
+                                <option>Elegant and premium</option>
+                                <option>Friendly and approachable</option>
+                                <option>Open to recommendations</option></select
+                            ><label for="pegs">Website pegs / design references</label
+                            ><textarea id="pegs" name="pegs"></textarea
+                            ><label for="competitors">Known competitors (optional)</label
+                            ><textarea id="competitors" name="competitors"></textarea>
+                        </div>
+                        <label for="content">Do you need help with website content?</label
+                        ><select id="content" name="content">
+                            <option value="">Select</option>
+                            <option>
+                                AI-generated — FREE, maximum 1,000 words total including buttons, headings and body
+                                copy, tailored to industry and audience
+                            </option>
+                            <option>Human-written — additional cost; our writer will contact you</option>
+                            <option>Existing content</option>
+                            <option>Undecided — discuss in meeting</option>
+                        </select>
+                        <div hidden="" id="contentLink">
+                            <label for="contentUrl">Google Drive link</label
+                            ><input id="contentUrl" name="contentUrl" type="text" />
+                        </div>
+                    </section>
+                    <section data-step="4" hidden="">
+                        <h2>Domain &amp; hosting</h2>
+                        <label for="pricingCurrency">Pricing currency (based on your location; change if needed)</label
+                        ><select id="pricingCurrency" name="pricingCurrency">
+                            <option>PHP</option>
+                            <option>USD</option>
+                            <option>GBP</option>
+                            <option>EUR</option>
+                            <option>CAD</option>
+                            <option>AUD</option>
+                            <option>SGD</option>
+                            <option>JPY</option>
+                            <option>HKD</option>
+                            <option>INR</option>
+                            <option>MYR</option>
+                            <option>THB</option>
+                            <option>IDR</option>
+                            <option>NZD</option>
+                            <option>CHF</option>
+                            <option>KRW</option>
+                            <option>CNY</option>
+                            <option>MXN</option>
+                            <option>BRL</option>
+                            <option>ZAR</option>
+                            <option>SEK</option>
+                            <option>NOK</option>
+                            <option>DKK</option>
+                            <option>PLN</option>
+                            <option>CZK</option>
+                            <option>HUF</option>
+                            <option>ISK</option>
+                            <option>RON</option>
+                            <option>TRY</option></select
+                        ><label for="domain">Do you own a domain?</label
+                        ><select id="domain" name="domain" required="">
+                            <option value="">Select</option>
+                            <option>Yes</option>
+                            <option>No</option>
+                        </select>
+                        <div hidden="" id="existingDomain">
+                            <label for="domainName">Existing domain *</label
+                            ><input
+                                id="domainName"
+                                name="domainName"
+                                placeholder="https://website-name.com"
+                                required=""
+                                type="text"
+                            /><small>Example: https://website-name.com</small
+                            ><label for="adminUrl">Website admin login URL (optional)</label
+                            ><input id="adminUrl" name="adminUrl" placeholder="https://website-name.com/wp-admin" />
+                        </div>
+                        <div hidden="" id="newDomain">
+                            <label for="extension">Preferred domain extension</label
+                            ><select id="extension" name="extension" required="">
+                                <option value="">Select</option>
+                                <option>.com — Standard, widely recognized, generally affordable</option>
+                                <option>.ph — Philippine identity, generally more expensive</option>
+                                <option>.com.ph — Philippine commercial website</option>
+                                <option>.net — Alternative to .com</option>
+                                <option>Recommend the best option for me</option>
+                            </select>
+                            <div hidden="" id="recommend">
+                                <label for="domainPreferences">Additional domain preferences (optional)</label
+                                ><textarea id="domainPreferences" name="domainPreferences"></textarea>
+                            </div>
+                            <label for="preferredDomain">Preferred domain name (optional — no extension)</label
+                            ><input
+                                id="preferredDomain"
+                                name="preferredDomain"
+                                placeholder="Suggested from business / brand name"
+                                type="text"
+                            /><label for="years">Registration period</label
+                            ><select id="years" name="years" required="">
+                                <option value="">Select</option>
+                                <option>1 year</option>
+                                <option>2 years</option>
+                                <option>3 years</option>
+                                <option>5 years</option></select
+                            ><button id="searchDomains" type="button">Find available domains</button>
+                            <div id="domainResults" role="status"></div>
+                            <p>
+                                Availability is not reserved. Final prices and renewal fees are confirmed in your
+                                quotation.
+                            </p>
+                            <div id="domainPricing" role="status"></div>
+                        </div>
+                        <label for="hosting">Do you need hosting?</label
+                        ><select id="hosting" name="hosting" required="">
+                            <option value="">Select</option>
+                            <option>Yes</option>
+                            <option>No / Already have</option>
+                        </select>
+                        <div hidden="" id="existingHosting"></div>
+                        <div hidden="" id="newHosting">
+                            <label for="hostingTerm">Preferred hosting payment</label
+                            ><select id="hostingTerm" name="hostingTerm">
+                                <option value="">Select</option>
+                                <option>Monthly — cancellation depends on provider</option>
+                                <option>Annual — recommended</option>
+                                <option>Multi-year</option>
+                                <option>Most cost-effective</option>
+                            </select>
+                            <div id="hostingPricing" role="status"></div>
+                        </div>
+                        <label for="businessEmail"
+                            >Professional business email? Additional cost; typically renewed annually.</label
+                        ><select id="businessEmail" name="businessEmail">
+                            <option value="">Select</option>
+                            <option>Yes</option>
+                            <option>No</option>
+                            <option>Not sure</option>
+                        </select>
+                        <div id="purchaseArea">
+                            <label for="purchase">Domain &amp; hosting purchase preference</label
+                            ><select id="purchase" name="purchase" required="">
+                                <option value="">Select</option>
+                                <option>Purchase directly from provider</option>
+                                <option>Purchase through us</option>
+                                <option>Not applicable / already owned</option>
+                            </select>
+                            <div hidden="" id="direct">
+                                <p>
+                                    We provide verified purchase links. You pay the provider directly using your own
+                                    account.
+                                </p>
+                            </div>
+                            <div hidden="" id="managed">
+                                <p>
+                                    We handle registration and setup on your behalf. Domain ownership remains yours.
+                                    Management may incur additional fees.
+                                </p>
+                            </div>
+                            <div hidden="" id="purchaseNotes">
+                                <label for="purchaseInstructions"
+                                    >Additional domain or hosting instructions (optional)</label
+                                ><textarea id="purchaseInstructions" name="purchaseInstructions"></textarea>
+                            </div>
+                            <p>
+                                Prices are shown in your selected currency and may change due to exchange rate
+                                fluctuations. Final charges depend on provider pricing and fees. Quotation will show
+                                upfront costs, registration validity, renewals, actual payment terms, discounts and
+                                limitations. Development fees are separate.
+                            </p>
+                        </div>
+                    </section>
+                    <section data-step="5" hidden="">
+                        <h2>Budget &amp; quotation</h2>
+                        <label for="budget">Estimated development budget</label
+                        ><select id="budget" name="budget">
+                            <option value="">Select</option>
+                            <option>Below ₱10,000</option>
+                            <option>₱10,000–₱20,000</option>
+                            <option>₱20,001–₱50,000</option>
+                            <option>Above ₱50,000</option>
+                            <option>Open to quotation</option></select
+                        ><label for="turnaround">Preferred turnaround</label
+                        ><select id="turnaround" name="turnaround">
+                            <option value="">Select</option>
+                            <option>Within 3 days</option>
+                            <option>Within 1 week</option>
+                            <option>Within 2–4 weeks</option>
+                            <option>Flexible</option>
+                        </select>
+                        <div hidden="" id="rush">
+                            <p>
+                                Expedited delivery is limited to static landing pages with basic contact forms, subject
+                                to readiness and availability. Rush fees may apply.
+                            </p>
+                        </div>
+                        <label for="launch">Preferred launch date</label
+                        ><input id="launch" name="launch" type="date" /><label for="additional"
+                            >Additional requirements</label
+                        ><textarea id="additional" name="additional"></textarea>
+                        <p>
+                            We use your information to assess your website needs, prepare a quotation and communicate
+                            with you. Access is restricted to the service provider. Contact us to request correction or
+                            deletion.
+                        </p>
+                        <label
+                            ><input name="consent" required="" type="checkbox" value="yes" /> I consent to the use of my
+                            information for this inquiry and quotation.</label
+                        >
+                        <p>
+                            No payment is collected here. Domain availability and promotions may change before purchase.
+                        </p>
+                    </section>
+                </div>
+                <div class="nav">
+                    <button class="secondary" id="back" type="button">Back</button
+                    ><button id="next" type="button">Continue</button>
+                </div>
+                <p id="status" role="status"></p>
+                <input
+                    aria-hidden="true"
+                    autocomplete="off"
+                    name="trap"
+                    style="position: absolute; left: -9999px"
+                    tabindex="-1"
+                />
+            </form>
+            <small>Secure inquiry · No payment required · v5.0</small>
+            </div>
+        </main>
+        <script>
+            window.addEventListener("error", function (e) {
+                document.getElementById("status").textContent = "Form error: " + e.message;
+            });
+        </script>
+        <script>
+            const form = document.getElementById("form");
+            const token =
+                Date.now().toString(36) +
+                "-" +
+                Math.random().toString(36).slice(2) +
+                "-" +
+                Math.random().toString(36).slice(2);
+            let step = 0;
+            const val = (n) => form.elements[n]?.value;
+            const checked = (n, v) =>
+                Array.from(form.querySelectorAll("input[name=" + n + "]:checked")).some((e) => e.value === v);
+            function show(id, on) {
+                const el = document.getElementById(id);
+                el.hidden = !on;
+                el.querySelectorAll("input,select,textarea").forEach((x) => (x.disabled = !on));
+            }
+            function sync() {
+                const social = val("type") === "Social Media Management Only";
+                show("socialOnly", social);
+                show("webOnly", !social);
+                for (const x of ["Facebook", "Instagram", "TikTok", "LinkedIn", "YouTube", "X", "Pinterest", "Threads"])
+                    show("social" + x, social && checked("social", x));
+                const landing = val("pageCount") === "1 page — Landing page" || val("type") === "Landing page";
+                show("multiPages", !social && !landing);
+                show("landingPages", !social && landing);
+                show(
+                    "pageHelp",
+                    !social && checked(landing ? "landingSections" : "pageTypes", "Write my own page names")
+                );
+                document.getElementById("seoNotice").hidden = !Array.from(
+                    form.querySelectorAll("[name=seo]:checked")
+                ).some((x) => x.value !== "Need recommendations");
+                show("brandQuestions", val("brandHelp") === "Yes");
+                show("noBrand", val("brandHelp") === "Yes" && val("branding") === "No");
+                form.elements.guidelines.required = val("branding") === "Yes";
+                show("contentLink", val("content") === "Existing content");
+                show("rush", ["Within 3 days", "Within 1 week"].includes(val("turnaround")));
+                show("otherIndustry", val("industry") === "Other");
+                show(
+                    "booking",
+                    val("type") === "Booking website" ||
+                        !!form.querySelector('[name=features][value="Online Booking & Reservations"]:checked')
+                );
+                show("ownerNotice", val("staff") === "Owner managed");
+                show("brandLink", ["Yes", "Partially"].includes(val("branding")));
+                show("existingDomain", val("domain") === "Yes");
+                show("newDomain", ["No", "Not sure"].includes(val("domain")));
+                show(
+                    "recommend",
+                    ["No", "Not sure"].includes(val("domain")) &&
+                        val("extension") === "Recommend the best option for me"
+                );
+                show("existingHosting", false);
+                show("newHosting", ["Yes", "Recommend a suitable option"].includes(val("hosting")));
+                show("purchaseArea", val("domain") === "No" || val("hosting") === "Yes");
+                show(
+                    "purchaseNotes",
+                    val("purchase") === "Purchase through us" && (val("domain") === "No" || val("hosting") === "Yes")
+                );
+                show("direct", val("purchase") === "Purchase directly from provider");
+                show("managed", val("purchase") === "Purchase through us");
+                form.querySelectorAll("[data-paid]").forEach(
+                    (x) => (x.closest(".choice").querySelector(".notice").hidden = !x.checked)
+                );
+                for (const el of form.querySelectorAll("input,select,textarea")) {
+                    const hiddenGroup = el.closest("div[hidden]");
+                    if (form.contains(hiddenGroup)) el.disabled = true;
+                }
+                for (const el of document.querySelector('[data-step="4"]').querySelectorAll("input,select,textarea"))
+                    el.disabled = true;
+            }
+            function render() {
+                document.querySelectorAll("[data-step]").forEach((s, i) => (s.hidden = i !== step || i === 4));
+                document.getElementById("counter").textContent = `Step ${step === 5 ? 5 : step + 1} of 5`;
+                document.getElementById("progress").value = step === 5 ? 5 : step + 1;
+                document.getElementById("back").disabled = !step;
+                document.getElementById("next").textContent = step === 5 ? "Request a Quote" : "Continue →";
+                sync();
+                if (step === 4) refreshPricing();
+                else document.getElementById("next").disabled = false;
+            }
+            form.addEventListener("change", (e) => {
+                sync();
+                if (step === 4) refreshPricing();
+                if (e.target.name === "brandHelp" && val("brandHelp") === "No" && step === 3) {
+                    step = 5;
+                    render();
+                }
+            });
+            form.addEventListener("submit", (e) => e.preventDefault());
+            document.getElementById("back").onclick = () => {
+                step -= step === 5 ? 2 : 1;
+                render();
+            };
+            document.getElementById("next").onclick = () => {
+                if (step === 4) {
+                    for (const id of ["domainName", "adminUrl"]) {
+                        const x = document.getElementById(id);
+                        if (!x.disabled) {
+                            const v = x.value.trim();
+                            const normalized = normalizeWebsite(v);
+                            x.setCustomValidity(v && !normalized ? "Enter a valid website address." : "");
+                            if (normalized) x.value = normalized;
+                        }
+                    }
+                }
+                const phone = form.elements.contact;
+                const normalized = normalizePhone(phone.value);
+                phone.setCustomValidity(validPhone(normalized) ? "" : "INVALID NUMBER");
+                const section = document.querySelector(`[data-step="${step}"]`);
+                for (const el of section.querySelectorAll("input,select,textarea"))
+                    if (!el.disabled && !el.reportValidity()) return;
+                if (step < 5) {
+                    step += step === 3 ? 2 : 1;
+                    render();
+                    return;
+                }
+                const d = {};
+                for (const [k, v] of new FormData(form)) {
+                    if (k in d) d[k] = [].concat(d[k], v);
+                    else d[k] = v;
+                }
+                d.contact = normalized;
+                for (const [k, v] of Object.entries(appContacts)) d[k.toLowerCase()] = v === true ? normalized : v;
+                d.preferredContact = preferredContact;
+                d.locations = d.locations || "UNSPECIFIED";
+                d.token = token;
+                const b = document.getElementById("next"),
+                    s = document.getElementById("status");
+                b.disabled = true;
+                s.textContent = "Submitting…";
+                if (typeof google === "undefined") {
+                    s.textContent = "Preview only. Deploy in Apps Script to submit.";
+                    b.disabled = false;
+                    return;
+                }
+                const complete = (r) => {
+                    form.hidden = true;
+                    document.getElementById("counter").hidden = true;
+                    document.getElementById("progress").hidden = true;
+                    const panel = document.createElement("section");
+                    panel.style.textAlign = "center";
+                    for (const [tag, text] of [
+                        ["h2", "Thank you for your inquiry!"],
+                        ["p", "Your quotation request has been successfully submitted."],
+                        ["h3", d.name + " - " + d.brand],
+                        ["p", "Expect your personalized quotation within 24 hours."],
+                        [
+                            "p",
+                            r.notified
+                                ? "Your complete inquiry receipt has been sent. Please check your inbox and spam folder."
+                                : "Your inquiry was saved, but email delivery could not be confirmed. Please keep your reference number.",
+                        ],
+                    ]) {
+                        const el = document.createElement(tag);
+                        el.textContent = text;
+                        panel.append(el);
+                    }
+                    form.after(panel);
+                    let idle;
+                    const reset = () => {
+                        clearTimeout(idle);
+                        idle = setTimeout(() => location.reload(), 300000);
+                    };
+                    panel.addEventListener("pointerdown", reset);
+                    panel.addEventListener("keydown", reset);
+                    reset();
+                    window.scrollTo(0, 0);
+                };
+                const fail = (e) => {
+                    s.textContent = e.message;
+                    b.disabled = false;
+                };
+                google.script.run
+                    .withSuccessHandler((r) => {
+                        if (r.done) {
+                            complete(r.done);
+                            return;
+                        }
+                        const panel = document.createElement("dialog");
+                        document.body.append(panel);
+                        panel.showModal();
+                        const msg = document.createElement("p");
+                        msg.textContent = "Enter the verification code sent to your email.";
+                        panel.append(msg);
+                        const code = document.createElement("input");
+                        code.placeholder = "Verification code";
+                        panel.append(code);
+                        const verify = document.createElement("button");
+                        verify.type = "button";
+                        verify.textContent = "Verify email";
+                        panel.append(verify);
+                        verify.onclick = () => {
+                            verify.disabled = true;
+                            google.script.run
+                                .withFailureHandler((e) => {
+                                    msg.textContent = e.message;
+                                    verify.disabled = false;
+                                })
+                                .withSuccessHandler((rows) => {
+                                    panel.replaceChildren();
+                                    const title = document.createElement("p");
+                                    title.textContent = "Thank you for your inquiry!";
+                                    panel.append(title);
+                                    const identity = document.createElement("p");
+                                    identity.textContent = d.name + " — " + d.email;
+                                    panel.append(identity);
+                                    for (const row of rows) {
+                                        const label = document.createElement("label"),
+                                            radio = document.createElement("input");
+                                        radio.type = "radio";
+                                        radio.name = "existingChoice";
+                                        radio.value = row.id;
+                                        label.append(
+                                            radio,
+                                            document.createTextNode(
+                                                row.brand + " — Version " + row.version + " — " + row.timestamp
+                                            )
+                                        );
+                                        panel.append(label);
+                                    }
+                                    const label = document.createElement("label"),
+                                        radio = document.createElement("input");
+                                    radio.type = "radio";
+                                    radio.name = "existingChoice";
+                                    radio.value = "new";
+                                    label.append(radio, document.createTextNode("No — submit a new inquiry"));
+                                    panel.append(label);
+                                    const yes = document.createElement("p");
+                                    yes.textContent =
+                                        "Select an existing inquiry above to request changes (Yes), or select No to create a new inquiry.";
+                                    panel.append(yes);
+                                    const notes = document.createElement("textarea");
+                                    notes.placeholder = "Additional instructions (optional)";
+                                    panel.append(notes);
+                                    const finish = document.createElement("button");
+                                    finish.type = "button";
+                                    finish.textContent = "Submit Changes Request";
+                                    panel.append(finish);
+                                    panel.onchange = () => {
+                                        const n = panel.querySelector("input:checked");
+                                        notes.hidden = n?.value === "new";
+                                        finish.textContent =
+                                            n?.value === "new" ? "Submit New Inquiry" : "Submit Changes Request";
+                                    };
+                                    finish.onclick = () => {
+                                        const n = panel.querySelector("input:checked");
+                                        if (!n) return;
+                                        finish.disabled = true;
+                                        google.script.run
+                                            .withFailureHandler((e) => {
+                                                title.textContent = e.message;
+                                                finish.disabled = false;
+                                            })
+                                            .withSuccessHandler((r) => {
+                                                panel.close();
+                                                panel.remove();
+                                                complete(r);
+                                            })
+                                            .finishInquiry(d, n.value === "new" ? "" : n.value, notes.value);
+                                    };
+                                })
+                                .verifyInquiry(d, code.value);
+                        };
+                    })
+                    .withFailureHandler(fail)
+                    .beginInquiry(d);
+            };
+            form.elements.launch.min = new Intl.DateTimeFormat("en-CA", {
+                timeZone: "Asia/Manila",
+                year: "numeric",
+                month: "2-digit",
+                day: "2-digit",
+            }).format(new Date());
+            render();
+            document.getElementById("searchDomains").onclick = () => {
+                const out = document.getElementById("domainResults"),
+                    b = document.getElementById("searchDomains");
+                if (typeof google === "undefined") {
+                    out.textContent = "Live search requires Apps Script deployment.";
+                    return;
+                }
+                b.disabled = true;
+                domainBusy = true;
+                updateNextBusy();
+                out.textContent = "Checking availability…";
+                const e = (val("extension") || "").split(" ")[0].replace(/^\./, "");
+                google.script.run
+                    .withSuccessHandler((rows) => {
+                        out.replaceChildren();
+                        b.disabled = false;
+                        domainBusy = false;
+                        updateNextBusy();
+                        const available = rows.filter((r) => r.status === "available");
+                        if (!available.length) {
+                            out.textContent = "No available names verified. Try another name or request assistance.";
+                            return;
+                        }
+                        available.forEach((r) => {
+                            const label = document.createElement("label"),
+                                radio = document.createElement("input");
+                            radio.type = "radio";
+                            radio.name = "domainChoice";
+                            radio.value = r.domain;
+                            label.append(
+                                radio,
+                                document.createTextNode(
+                                    " " +
+                                        r.domain +
+                                        " — available at time of check" +
+                                        (r.rdap === "not found"
+                                            ? " · RDAP: no registration found"
+                                            : " · Registrar verified only")
+                                )
+                            );
+                            out.append(label);
+                        });
+                    })
+                    .withFailureHandler((e) => {
+                        out.textContent = e.message;
+                        b.disabled = false;
+                        domainBusy = false;
+                        updateNextBusy();
+                    })
+                    .findDomains(val("preferredDomain") || val("brand"), e);
+            };
+            function normalizeWebsite(v) {
+                try {
+                    const u = new URL(/^https?:\/\//i.test(v) ? v : "https://" + v);
+                    return /^https?:$/.test(u.protocol) &&
+                        !u.username &&
+                        !u.password &&
+                        /^(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z]{2,63}$/i.test(u.hostname)
+                        ? u.href
+                        : "";
+                } catch (e) {
+                    return "";
+                }
+            }
+            let priceSeq = 0,
+                priceTimer,
+                pricingBusy = false,
+                domainBusy = false;
+            function updateNextBusy() {
+                if (step === 4) document.getElementById("next").disabled = pricingBusy || domainBusy;
+            }
+            function refreshPricing() {
+                clearTimeout(priceTimer);
+                const seq = ++priceSeq;
+                const needDomain = val("domain") === "No",
+                    needHost = val("hosting") === "Yes";
+                const ext = (val("extension") || "").split(" ")[0],
+                    extension = ext.startsWith(".") ? ext : val("extension") ? ".com" : "";
+                const base = (val("preferredDomain") || val("brand") || "").toLowerCase().replace(/[^a-z0-9-]/g, "");
+                const panels = [
+                    ["domain", needDomain && extension && val("years")],
+                    ["hosting", needHost && val("hostingTerm")],
+                ];
+                for (const [kind, on] of panels) {
+                    const el = document.getElementById(kind + "Pricing");
+                    el.textContent = on ? "Loading prices…" : "";
+                }
+                pricingBusy = panels.some((x) => x[1]);
+                updateNextBusy();
+                if (!pricingBusy) return;
+                priceTimer = setTimeout(() => {
+                    google.script.run
+                        .withFailureHandler((e) => {
+                            if (seq === priceSeq) {
+                                pricingBusy = false;
+                                updateNextBusy();
+                            }
+                            if (seq === priceSeq)
+                                for (const [kind, on] of panels)
+                                    if (on)
+                                        document.getElementById(kind + "Pricing").textContent =
+                                            "Pricing unavailable: " + e.message;
+                        })
+                        .withSuccessHandler((rows) => {
+                            if (seq !== priceSeq) return;
+                            pricingBusy = false;
+                            updateNextBusy();
+                            for (const [kind, on] of panels) {
+                                if (!on) continue;
+                                const out = document.getElementById(kind + "Pricing");
+                                out.replaceChildren();
+                                const h = document.createElement("h3");
+                                h.textContent =
+                                    kind === "domain"
+                                        ? "Domain comparison — " + base + extension
+                                        : "Hosting comparison";
+                                out.append(h);
+                                const isD = kind === "domain";
+                                const term = val("hostingTerm") || "";
+                                const list = rows
+                                    .filter((r) =>
+                                        isD
+                                            ? r.item === extension && parseInt(r.term) === parseInt(val("years"))
+                                            : !r.item.startsWith(".") &&
+                                              (!term.startsWith("Monthly") || parseInt(r.term) === 1) &&
+                                              (!term.startsWith("Annual") || parseInt(r.term) === 12) &&
+                                              (!term.startsWith("Multi-year") || parseInt(r.term) > 12)
+                                    )
+                                    .sort((a, b) => a.upfront - b.upfront);
+                                const unique = list
+                                    .filter((r, i) => list.findIndex((x) => x.provider === r.provider) === i)
+                                    .slice(0, 3);
+                                const table = document.createElement("table");
+                                table.className = "priceTable";
+                                const head = table.insertRow();
+                                const cols = isD
+                                    ? [
+                                          "Provider",
+                                          parseInt(val("years")) === 1 ? "First year" : "Upfront",
+                                          "Annual renewal",
+                                          "Buy domain",
+                                      ]
+                                    : [
+                                          "Provider / plan",
+                                          "Monthly equivalent",
+                                          "Upfront",
+                                          "Validity",
+                                          "Renewal / term",
+                                          "Purchase",
+                                      ];
+                                for (const v of cols) {
+                                    const th = document.createElement("th");
+                                    th.textContent = v;
+                                    head.append(th);
+                                }
+                                const currency = val("pricingCurrency") || "PHP";
+                                const money = (n) =>
+                                    new Intl.NumberFormat(undefined, { style: "currency", currency }).format(Number(n));
+                                const showRow = (r, verified) => {
+                                    const row = table.insertRow();
+                                    const values = isD
+                                        ? [
+                                              r.provider,
+                                              verified ? money(r.upfront) : "Check provider",
+                                              verified ? money(r.renewal) : "Unverified",
+                                          ]
+                                        : [
+                                              r.provider + " " + (r.item || ""),
+                                              verified ? money(r.upfront / parseInt(r.term)) : "Check provider",
+                                              verified ? money(r.upfront) : "Unverified",
+                                              verified ? r.term : "Check provider",
+                                              verified ? money(r.renewal) : "Unverified",
+                                          ];
+                                    for (const v of values) row.insertCell().textContent = v;
+                                    const a = document.createElement("a");
+                                    a.href =
+                                        isD && r.provider === "Namecheap"
+                                            ? "https://www.namecheap.com/domains/registration/results/?domain=" +
+                                              encodeURIComponent(base + extension)
+                                            : r.url;
+                                    a.target = "_blank";
+                                    a.rel = "noopener noreferrer";
+                                    a.textContent = "View / buy";
+                                    row.insertCell().append(a);
+                                    if (verified) {
+                                        const detail = table.insertRow().insertCell();
+                                        detail.colSpan = cols.length;
+                                        detail.style.color = "#FBBF24";
+                                        detail.textContent = "Verified " + r.verified + " · " + r.notes;
+                                    }
+                                };
+                                unique.forEach((r) => showRow(r, true));
+                                if (!unique.length) {
+                                    out.append(
+                                        document.createTextNode(
+                                            "No verified prices for this term. Choose another term or request a quotation."
+                                        )
+                                    );
+                                    continue;
+                                }
+                                const tableScroll = document.createElement("div");
+                                tableScroll.className = "tableScroll";
+                                tableScroll.tabIndex = 0;
+                                tableScroll.setAttribute("role", "region");
+                                tableScroll.setAttribute("aria-label", isD ? "Domain price comparison" : "Hosting price comparison");
+                                tableScroll.append(table);
+                                out.append(tableScroll);
+                                const note = document.createElement("small");
+                                note.style.color = "#FBBF24";
+                                note.textContent =
+                                    "Standard advertised prices only; confirm availability, discounts and final charges at checkout. Only verified offers are shown.";
+                                out.append(note);
+                            }
+                        })
+                        .getLocalizedPricing(val("pricingCurrency") || "PHP");
+                }, 350);
+            }
+            const appContacts = {};
+            let preferredContact = "",
+                activeApp = "";
+            const apps = ["WhatsApp", "Viber", "WeChat"];
+            const $ = (id) => document.getElementById(id);
+            function normalizePhone(v) {
+                v = v.replace(/[ ()-]/g, "");
+                return /^09\d{9}$/.test(v) ? "+63" + v.slice(1) : v;
+            }
+            function validPhone(v) {
+                return (
+                    /^\+[1-9]\d{6,14}$/.test(v) &&
+                    (!v.startsWith("+63") || /^\+639\d{9}$/.test(v)) &&
+                    !/(\d)\1{6}/.test(v) &&
+                    !["123456789", "987654321"].includes(v.slice(-9))
+                );
+            }
+            function contactRender() {
+                $("contactApps").replaceChildren();
+                $("contactDetails").replaceChildren();
+                $("preferredButtons").replaceChildren();
+                for (const app of apps) {
+                    const b = document.createElement("button");
+                    b.type = "button";
+                    b.className = appContacts[app] ? "" : "secondary";
+                    b.textContent = (appContacts[app] ? "✓ " : "") + app;
+                    b.onclick = () => {
+                        activeApp = app;
+                        $("appQuestion").textContent = "Is your " + app + " number the same as your contact number?";
+                        $("customPhone").hidden = true;
+                        $("appNumber").value = typeof appContacts[app] === "string" ? appContacts[app] : "";
+                        $("contactDialog").showModal();
+                    };
+                    $("contactApps").append(b);
+                    if (appContacts[app]) {
+                        const line = document.createElement("small");
+                        line.style.display = "block";
+                        line.textContent =
+                            app + ": " + (appContacts[app] === true ? form.elements.contact.value : appContacts[app]);
+                        $("contactDetails").append(line);
+                    }
+                }
+                const selected = apps.filter((a) => appContacts[a]);
+                $("preferredRow").hidden = !selected.length;
+                if (preferredContact !== "Mobile" && !selected.includes(preferredContact)) preferredContact = "";
+                for (const a of ["Mobile", ...selected]) {
+                    const b = document.createElement("button");
+                    b.type = "button";
+                    b.className = preferredContact === a ? "" : "secondary";
+                    b.textContent = a;
+                    b.onclick = () => {
+                        preferredContact = preferredContact === a ? "" : a;
+                        contactRender();
+                    };
+                    $("preferredButtons").append(b);
+                }
+            }
+            $("samePhone").onclick = () => {
+                appContacts[activeApp] = true;
+                $("contactDialog").close();
+                contactRender();
+            };
+            $("differentPhone").onclick = () => {
+                $("customPhone").hidden = false;
+                $("appNumber").disabled = false;
+                $("appNumber").focus();
+            };
+            $("saveApp").onclick = () => {
+                const v = $("appNumber").value.trim();
+                if (v) appContacts[activeApp] = v;
+                else delete appContacts[activeApp];
+                $("contactDialog").close();
+                contactRender();
+            };
+            $("removeApp").onclick = () => {
+                delete appContacts[activeApp];
+                $("contactDialog").close();
+                contactRender();
+            };
+            $("cancelApp").onclick = () => $("contactDialog").close();
+            form.elements.contact.addEventListener("input", contactRender);
+            contactRender();
+            form.elements.pricingCurrency.addEventListener(
+                "change",
+                () => (form.elements.pricingCurrency.dataset.manual = "1")
+            );
+            fetch("https://ipapi.co/json/", { credentials: "omit" })
+                .then((r) => {
+                    if (!r.ok) throw Error();
+                    return r.json();
+                })
+                .then((j) => {
+                    const c = form.elements.pricingCurrency;
+                    if (c && !c.dataset.manual && Array.from(c.options).some((o) => o.value === j.currency)) {
+                        c.value = j.currency;
+                        if (step === 4) refreshPricing();
+                    }
+                    if (/^\+\d{1,4}$/.test(j.country_calling_code || "") && !form.elements.contact.value)
+                        form.elements.contact.value = j.country_calling_code + " ";
+                })
+                .catch(() => {
+                    if (!form.elements.contact.value) form.elements.contact.placeholder = "+63 917 1234567";
+                });
+        </script>
+
+        <script>
+            (() => {
+                const views = new Map(
+                    ['home', 'website', 'ai'].map(id => [id, document.getElementById(id)])
+                );
+                document.querySelectorAll('[data-inquiry-view]').forEach(button => {
+                    button.addEventListener('click', () => {
+                        const current = views.get(button.dataset.inquiryView);
+                        views.forEach(view => { view.hidden = view !== current; });
+                        const heading = current.querySelector('h1');
+                        heading.tabIndex = -1;
+                        heading.focus();
+                        window.scrollTo(0, 0);
+                    });
+                });
+
+                const form = document.getElementById('ai-form');
+                const submit = document.getElementById('quote');
+                const status = document.getElementById('ai-submission-status');
+                form.addEventListener('submit', event => {
+                    event.preventDefault();
+                    if (submit.disabled) return;
+                    const data = new FormData(form);
+                    const inquiry = { ...Object.fromEntries(data), services: data.getAll('services') };
+                    status.hidden = false;
+                    if (!inquiry.services.length) {
+                        status.textContent = 'Select at least one service.';
+                        form.querySelector('[name="services"]').focus();
+                        return;
+                    }
+                    if (!window.google || !google.script || !google.script.run) {
+                        status.textContent = 'Open the deployed Apps Script link to submit this form.';
+                        return;
+                    }
+                    submit.disabled = true;
+                    status.textContent = 'Sending your inquiry…';
+                    google.script.run
+                        .withSuccessHandler(confirmation => {
+                            submit.disabled = false;
+                            form.reset();
+                            let message = 'Thanks! Your AI & Automation inquiry was received.';
+                            if (confirmation.emailed) {
+                                message += confirmation.portfolioIncluded
+                                    ? ' Check your email for your confirmation and portfolio link.'
+                                    : ' Check your email for your confirmation.';
+                            } else {
+                                message += ' The confirmation email could not be sent.';
+                            }
+                            status.textContent = message;
+                        })
+                        .withFailureHandler(error => {
+                            submit.disabled = false;
+                            const message = error && error.message;
+                            status.textContent = /^(Please complete required fields|Select at least one service|Submission too long|Please try again later)\./.test(message || '')
+                                ? message
+                                : 'Unable to submit your inquiry. Please try again.';
+                        })
+                        .submitAiInquiry(inquiry);
+                });
+            })();
+        </script>
+    <script>
+(() => {
+  const canHover = window.matchMedia('(any-hover: hover) and (any-pointer: fine)');
+  let sound;
+  let enabled = false;
+  let lastPlayed = -Infinity;
+
+  function enableSound() {
+    if (!canHover.matches) return;
+    sound ||= new Audio('../inquiry-hover.mp3');
+    sound.volume = 0.35;
+    sound.preload = 'auto';
+    enabled = true;
+  }
+
+  for (const button of document.querySelectorAll('[data-inquiry-chirp]')) {
+    button.addEventListener('pointerenter', (event) => {
+      if (event.pointerType !== 'mouse' || !canHover.matches || !enabled) return;
+      const now = performance.now();
+      if (now - lastPlayed < 300) return;
+      lastPlayed = now;
+      sound.currentTime = 0;
+      sound.play().catch(() => {});
+    });
+  }
+  window.addEventListener('pointerdown', enableSound, { passive: true });
+  window.addEventListener('keydown', enableSound);
+})();
+</script>
+</body>
+</html>
