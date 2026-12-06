@@ -317,15 +317,16 @@ function trackInquirySuccess(inquiryType) {
 <label><input type="checkbox" name="services" value="Custom AI-Powered Business Systems"> Custom AI-Powered Business Systems</label>
 </fieldset>
 <h2>About your project</h2>
-<label for="project">What would you like to automate or improve?</label><textarea id="project" name="project" required></textarea>
-<label for="tools">Tools you currently use</label><input id="tools" name="tools">
-<label for="outcome">What outcome do you want?</label><input id="outcome" name="outcome">
+<label for="project">What would you like to automate or improve? *</label><textarea id="project" name="project" required></textarea>
+<label for="tools">Tools you currently use *</label><input id="tools" name="tools" required>
+<label for="outcome">What outcome do you want? *</label><input id="outcome" name="outcome" required>
 <label for="timeline">Timeline</label><select id="timeline" name="timeline"><option value="">Select a timeline</option><option>Within a month</option><option>1–3 months</option><option>Flexible</option></select>
 <label for="ai-budget">Estimated budget and currency</label><input id="ai-budget" name="budget">
 <h2>Contact details</h2>
-<label for="full-name">Full name</label><input id="full-name" name="name" required autocomplete="name">
-<label for="business">Business name</label><input id="business" name="business" required autocomplete="organization">
-<label for="email-address">Email address</label><input id="email-address" name="email" required type="email" autocomplete="email">
+<label for="full-name">Full name *</label><input id="full-name" name="name" required autocomplete="name">
+<label for="business">Business name *</label><input id="business" name="business" required autocomplete="organization">
+<label for="ai-industry">Business Industry *</label><input id="ai-industry" name="industry" required maxlength="150">
+<label for="email-address">Email address *</label><input id="email-address" name="email" required type="email" autocomplete="email">
 <div class="disclaimer"><strong>AI tools and subscriptions</strong><p>Please provide access to any AI tools, agents, or platforms your project requires. If you don’t already have access, you’ll need to purchase the required subscriptions or credits. These costs are separate from my service fee.</p></div>
 <div hidden aria-hidden="true"><input name="trap" tabindex="-1" autocomplete="off"></div>
 <button type="submit" id="quote">Request a Quote</button>
