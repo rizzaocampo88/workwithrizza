@@ -11408,8 +11408,9 @@
                 display: none !important;
             }
         }
-        /*# sourceMappingURL=bootstrap.min.css.map */</style
-    ><style>
+        
+
+
         :root {
             color-scheme: dark;
             --navy: #0f172a;
@@ -11578,8 +11579,9 @@
                 -webkit-mask-image: none;
                 mask-image: none;
             }
-        }</style
-    ><style>
+        }
+
+
         [data-page="work-with-me"] .hero-copy h1 {
             font-size: clamp(2.55rem, 5.1vw, 4.65rem);
             max-width: 19ch;
