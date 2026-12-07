@@ -1,0 +1,20 @@
+media:
+  input: blog/images
+  output: /blog/images
+
+content:
+  - name: posts
+    label: Industry Updates
+    type: collection
+    path: _industry_updates
+    filename: "{primary}.md"
+    view:
+      primary: title
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Publish date, type: date, required: true }
+      - { name: description, label: SEO description, type: text, required: true }
+      - { name: image, label: Cover image, type: image }
+      - { name: image_alt, label: Cover image alt text, type: string }
+      - { name: published, label: Publish to website, type: boolean, default: false }
+      - { name: body, label: Article, type: rich-text, required: true }
