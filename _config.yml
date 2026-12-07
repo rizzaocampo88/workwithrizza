@@ -1,0 +1,12 @@
+url: https://workwithrizza.com
+timezone: Asia/Manila
+collections:
+  industry_updates:
+    output: true
+    permalink: /blog/:name/
+defaults:
+  - scope:
+      path: ""
+      type: industry_updates
+    values:
+      layout: industry-update

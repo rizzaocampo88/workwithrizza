@@ -1,19 +1,30 @@
+---
+---
 <!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SEO, AI &amp; Web Industry Updates | Work with Rizza</title>
-  <meta name="description" content="Practical notes on what’s changing in local search, AI automation, and web development, what it means for small businesses, and what to try next.">
-  <link rel="canonical" href="https://workwithrizza.com/blog/">
-<link rel="stylesheet" href="./bootstrap.css">
-<meta name="google-adsense-account" content="ca-pub-4690571526352767">
-
-</head>
+<title>SEO, AI &amp; Web Industry Updates | Work with Rizza</title><meta name="description" content="Practical notes on what’s changing in local search, AI automation, and web development, what it means for small businesses, and what to try next."><link rel="canonical" href="https://workwithrizza.com/blog/">
+<link rel="stylesheet" href="./bootstrap.css"></head>
 <body>
 <header class="site-head"><div class="container wrap py-3"><a class="fw-bold text-decoration-none text-light" href="../">Work with Rizza</a></div></header>
 <main class="container wrap block">
 <h1>Industry Updates</h1>
 <p class="fs-5 mt-4">My notes on what’s changing in local search, web development, and AI automation, and what it means for small businesses.</p>
 
+{% assign updates = site.industry_updates | sort: "date" | reverse %}
+{% if updates.size > 0 %}
+<section class="row g-3 mt-4" aria-label="Latest articles">
+{% for post in updates %}
+  <article class="col-md-6">
+    <div class="panel">
+      <p><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time></p>
+      <h2><a href="{{ post.url | relative_url | escape }}">{{ post.title | escape }}</a></h2>
+      <p>{{ post.description | escape }}</p>
+    </div>
+  </article>
+{% endfor %}
+</section>
+{% endif %}
 </main>
 <footer><div class="container wrap py-3"><a href="../">Back to Work with Rizza</a></div></footer>
 </body></html>
