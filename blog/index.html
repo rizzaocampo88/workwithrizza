@@ -1,30 +1,57 @@
----
----
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SEO, AI &amp; Web Industry Updates | Work with Rizza</title><meta name="description" content="Practical notes on what’s changing in local search, AI automation, and web development, what it means for small businesses, and what to try next."><link rel="canonical" href="https://workwithrizza.com/blog/">
-<link rel="stylesheet" href="./bootstrap.css"></head>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.title | escape }} | Work with Rizza</title>
+<meta name="description" content="{{ page.description | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url | escape }}">
+<link rel="stylesheet" href="{{ '/blog/bootstrap.css' | relative_url }}">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4690571526352767"
+        crossorigin="anonymous"></script>
+<style>
+.article-with-ad {
+  display: grid;
+  gap: 1.5rem;
+}
+.article-with-ad > * {
+  min-width: 0;
+}
+@media (min-width: 992px) {
+  .article-with-ad {
+    grid-template-columns: minmax(0, 1fr) 300px;
+    align-items: start;
+  }
+}
+</style>
+</head>
 <body>
-<header class="site-head"><div class="container wrap py-3"><a class="fw-bold text-decoration-none text-light" href="../">Work with Rizza</a></div></header>
+<header class="site-head"><div class="container wrap py-3"><a class="fw-bold text-decoration-none text-light" href="{{ '/' | relative_url }}">Work with Rizza</a></div></header>
 <main class="container wrap block">
-<h1>Industry Updates</h1>
-<p class="fs-5 mt-4">My notes on what’s changing in local search, web development, and AI automation, and what it means for small businesses.</p>
-
-{% assign updates = site.industry_updates | sort: "date" | reverse %}
-{% if updates.size > 0 %}
-<section class="row g-3 mt-4" aria-label="Latest articles">
-{% for post in updates %}
-  <article class="col-md-6">
-    <div class="panel">
-      <p><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time></p>
-      <h2><a href="{{ post.url | relative_url | escape }}">{{ post.title | escape }}</a></h2>
-      <p>{{ post.description | escape }}</p>
-    </div>
-  </article>
-{% endfor %}
-</section>
+<article>
+<p><a href="{{ '/blog/' | relative_url }}">Back to Industry Updates</a></p>
+<h1>{{ page.title | escape }}</h1>
+<p><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time></p>
+{% if page.image and page.image != "" %}
+<figure><img class="img-fluid rounded" src="{{ page.image | relative_url | escape }}" alt="{{ page.image_alt | escape }}"></figure>
 {% endif %}
+<div class="article-with-ad">
+  <div class="article-content">{{ content }}</div>
+  <aside aria-label="Advertisement">
+    <!-- Blog Post Display -->
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-4690571526352767"
+         data-ad-slot="5052763423"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>
+      (window.adsbygoogle = window.adsbygoogle || []).push({});
+    </script>
+  </aside>
+</div>
+</article>
 </main>
-<footer><div class="container wrap py-3"><a href="../">Back to Work with Rizza</a></div></footer>
-</body></html>
+<footer><div class="container wrap py-3"><a href="{{ '/' | relative_url }}">Back to Work with Rizza</a></div></footer>
+</body>
+</html>
