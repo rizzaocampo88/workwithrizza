@@ -1,5 +1,5 @@
 ---
-title: Marketing Tech & AI News — December 6, 2026
+title: Marketing Tech & AI News
 date: 2026-12-07
 description: >-
   December 6 marketing and AI news covers how AI search affects ad attribution,
