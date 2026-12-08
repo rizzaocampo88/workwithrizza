@@ -20,3 +20,5 @@ published: true
 </ul>
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/dtN3nH3P6l0?si=_hS8-Ap9AzYRcCGC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<p>Source: <a href="https://www.seroundtable.com/recap-12-07-2026-42698.html" target="_blank">https://www.seroundtable.com/recap-12-07-2026-42698.html</a>
