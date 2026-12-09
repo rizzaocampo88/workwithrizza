@@ -1,10 +1,11 @@
 ---
 title: Non-Tech Updates | Why I Chose Web Development as My Career
+category: Industry Updates
 date: 2026-12-09
 description: >-
   From coding over 100 pages manually to embracing AI, I share my web
   development journey, the mentors who shaped me and why learning the core still
-  matters.
+  matters. 
 image: /blog/images/my-first-personal-website.webp
 image_alt: >-
   Early personal portfolio website featuring a red and black custom web design,
