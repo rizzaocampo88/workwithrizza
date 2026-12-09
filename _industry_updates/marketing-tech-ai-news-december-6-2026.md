@@ -1,10 +1,11 @@
 ---
 title: Marketing Tech & AI News
+category: Industry Updates
 date: 2026-12-07
 description: >-
   December 6 marketing and AI news covers how AI search affects ad attribution,
   how ZORO SEO tracks brand visibility, and Adobe’s new AI tools for ad
-  creation.
+  creation. 
 image: /blog/images/AI search visibility and ad variants.png
 image_alt: >-
   A laptop displays a search analytics chart with a gap in the data, flanked by
