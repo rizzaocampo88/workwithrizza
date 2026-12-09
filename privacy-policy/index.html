@@ -1,3 +1,5 @@
+---
+---
 <!doctype html>
 <html lang="en">
 <head>
@@ -7,6 +9,7 @@
     <meta name="description" content="How Work with Rizza handles inquiry information, analytics, advertising, and embedded video.">
     <link rel="canonical" href="https://workwithrizza.com/privacy-policy/">
     <link rel="stylesheet" href="../blog/bootstrap.css">
+    <link rel="stylesheet" href="{{ '/site-footer.css' | relative_url }}">
 </head>
 <body>
     <header class="site-head">
@@ -26,6 +29,6 @@
 <h2>Privacy requests</h2>
 <p>Use the <a href="../inquire/">inquiry form</a> to ask about your personal information or request access, a correction, or deletion. Mention that your message is a privacy request.</p>
     </main>
-    <footer><div class="container wrap py-3"><a href="../">Home</a> <span class="mx-2" aria-hidden="true">/</span><a href="../privacy-policy/">Privacy Policy</a> <span class="mx-2" aria-hidden="true">/</span><a href="../terms-of-use/">Terms of Use</a></div></footer>
+    {% include site-footer.html %}
 </body>
 </html>

@@ -1,3 +1,5 @@
+---
+---
 <!doctype html>
 
 <html>
@@ -47,6 +49,7 @@
         
         <meta content="width=device-width,initial-scale=1" name="viewport" />
         <link rel="stylesheet" href="./bootstrap.css">
+    <link rel="stylesheet" href="{{ '/site-footer.css' | relative_url }}">
     <title>Request a Website, SEO or AI Automation Quote | Work with Rizza</title><meta name="description" content="Tell me what you’re building or what’s slowing your team down. Choose a website and SEO inquiry or an AI and automation inquiry to get started."><link rel="canonical" href="https://workwithrizza.com/inquire/"><script>
 (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -923,7 +926,7 @@ function trackInquirySuccess(inquiryType) {
             <small>Secure inquiry · No payment required · v5.0</small>
             </div>
         </main>
-        <footer><div class="container wrap py-3"><a href="../">Work with Rizza</a> <span class="mx-2" aria-hidden="true">/</span><a href="../privacy-policy/">Privacy Policy</a> <span class="mx-2" aria-hidden="true">/</span><a href="../terms-of-use/">Terms of Use</a></div></footer>
+        {% include site-footer.html %}
         <script>
             window.addEventListener("error", function (e) {
                 document.getElementById("status").textContent = "Form error: " + e.message;

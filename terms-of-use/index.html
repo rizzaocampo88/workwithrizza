@@ -1,3 +1,5 @@
+---
+---
 <!doctype html>
 <html lang="en">
 <head>
@@ -7,6 +9,7 @@
     <meta name="description" content="Terms for browsing Work with Rizza and reading Industry Updates.">
     <link rel="canonical" href="https://workwithrizza.com/terms-of-use/">
     <link rel="stylesheet" href="../blog/bootstrap.css">
+    <link rel="stylesheet" href="{{ '/site-footer.css' | relative_url }}">
 </head>
 <body>
     <header class="site-head">
@@ -23,6 +26,6 @@
 <h2>Corrections</h2>
 <p>Use the <a href="../inquire/">inquiry form</a> to report an error or raise a question about attribution. Include the article link so I can review it.</p>
     </main>
-    <footer><div class="container wrap py-3"><a href="../">Home</a> <span class="mx-2" aria-hidden="true">/</span><a href="../privacy-policy/">Privacy Policy</a> <span class="mx-2" aria-hidden="true">/</span><a href="../terms-of-use/">Terms of Use</a></div></footer>
+    {% include site-footer.html %}
 </body>
 </html>

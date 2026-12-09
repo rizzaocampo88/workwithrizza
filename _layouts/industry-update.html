@@ -7,6 +7,7 @@
 <meta name="description" content="{{ page.description | escape }}">
 <link rel="canonical" href="{{ page.url | absolute_url | escape }}">
 <link rel="stylesheet" href="{{ '/blog/bootstrap.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/site-footer.css' | relative_url }}">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4690571526352767"
         crossorigin="anonymous"></script>
 <style>
@@ -52,6 +53,6 @@
 </div>
 </article>
 </main>
-<footer><div class="container wrap py-3"><a href="{{ '/' | relative_url }}">Back to Work with Rizza</a> <span class="mx-2" aria-hidden="true">/</span><a href="{{ '/privacy-policy/' | relative_url }}">Privacy Policy</a> <span class="mx-2" aria-hidden="true">/</span><a href="{{ '/terms-of-use/' | relative_url }}">Terms of Use</a></div></footer>
+{% include site-footer.html %}
 </body>
 </html>

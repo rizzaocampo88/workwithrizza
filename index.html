@@ -19,6 +19,7 @@
   
     
     <link rel="stylesheet" href="./bootstrap.css?v=1ac0a23b25a1">
+    <link rel="stylesheet" href="{{ '/site-footer.css' | relative_url }}">
     </head>
     <header class="site-head">
         <div class="container wrap py-3 d-flex flex-wrap align-items-center justify-content-between gap-2">
@@ -110,10 +111,7 @@
         </section>
         {% endif %}
     </main>
-    <footer class="mt-4">
-        <div class="container wrap py-3">
-            Work with Rizza <span class="mx-2" aria-hidden="true">/</span><a href="./blog/">Industry Updates</a> <span class="mx-2" aria-hidden="true">/</span><a href="./privacy-policy/">Privacy Policy</a> <span class="mx-2" aria-hidden="true">/</span><a href="./terms-of-use/">Terms of Use</a></div>
-    </footer>
+    {% include site-footer.html %}
     <script>
         (() => {
             const canHover = window.matchMedia("(any-hover: hover) and (any-pointer: fine)");
