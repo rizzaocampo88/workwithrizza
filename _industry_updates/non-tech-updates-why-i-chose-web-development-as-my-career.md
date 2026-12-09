@@ -25,13 +25,15 @@ published: true
 <p>We're still Facebook friends today. Even their wives know me!</p>
 
 <figure>
-    <img src="blog/images/my-early-web-development-days-2011.webp"
-         alt="My 2011 Windows XP desktop featuring my former web development team, Dreamweaver and Photoshop"
-         loading="lazy"
-         style="max-width: 100%; height: auto;">
-    <figcaption>
-        <em>“different office! my heart stays the same.....” — September 12, 2011.</em>
-    </figcaption>
+  <img
+    src="/blog/images/my-early-web-development-days-2011.webp"
+    alt="My 2011 Windows XP desktop featuring my former web development team, Dreamweaver and Photoshop"
+    loading="lazy"
+    style="display: block; max-width: 100%; width: 400px; height: auto; margin: 0 auto;"
+  >
+  <figcaption style="text-align: center;">
+    <small><em>“different office! my heart stays the same.....” — September 12, 2011.</em></small>
+  </figcaption>
 </figure>
 
 <h2>The Experience I Wouldn't Trade</h2>
