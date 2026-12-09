@@ -4,7 +4,7 @@ media:
 
 content:
   - name: posts
-    label: Industry Updates
+    label: Blog & Insights
     type: collection
     path: _industry_updates
     filename: "{primary}.md"
@@ -12,6 +12,17 @@ content:
       primary: title
     fields:
       - { name: title, label: Title, type: string, required: true }
+
+      - name: category
+        label: Category
+        type: select
+        required: true
+        default: Industry Updates
+        options:
+          values:
+            - Industry Updates
+            - Non-Tech Updates
+
       - { name: date, label: Publish date, type: date, required: true }
       - { name: description, label: SEO description, type: text, required: true }
       - { name: image, label: Cover image, type: image }
