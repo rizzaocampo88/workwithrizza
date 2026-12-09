@@ -1,9 +1,10 @@
 ---
 title: Search & AI News
+category: Industry Updates
 date: 2026-12-08
 description: >-
   Google Discover targets low-quality AI content, ChatGPT tests multi-image ads,
-  and Google AI Mode adds website shortcuts in this 1-minute search recap.
+  and Google AI Mode adds website shortcuts in this 1-minute search recap. 
 image: /blog/images/Filtered smartphone feed and sponsored carousel.png
 image_alt: >-
   Smartphone with a filter icon over a content feed beside a chat ad carousel
