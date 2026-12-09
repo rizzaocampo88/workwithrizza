@@ -11,6 +11,22 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4690571526352767"
         crossorigin="anonymous"></script>
 <style>
+.article-cover {
+  text-align: center;
+  margin: 1rem auto;
+}
+.article-cover img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: min(100%, 400px);
+  max-height: 220px;
+  margin: 0 auto;
+  object-fit: contain;
+}
+@media (max-width: 767px) {
+  .article-cover img { max-height: 180px; }
+}
 .article-with-ad {
   display: grid;
   gap: 1.5rem;
@@ -30,11 +46,11 @@
 <header class="site-head"><div class="container wrap py-3"><a class="fw-bold text-decoration-none text-light" href="{{ '/' | relative_url }}">Work with Rizza</a></div></header>
 <main class="container wrap block">
 <article>
-<p><a href="{{ '/blog/' | relative_url }}">Back to Industry Updates</a></p>
+<p><a href="{{ '/blog/' | relative_url }}">Back to Blog &amp; Insights</a></p>
 <h1>{{ page.title | escape }}</h1>
 <p><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time></p>
 {% if page.image and page.image != "" %}
-<figure><img class="img-fluid rounded" src="{{ page.image | relative_url | escape }}" alt="{{ page.image_alt | escape }}"></figure>
+<figure class="article-cover"><img class="img-fluid rounded" src="{{ page.image | relative_url | escape }}" alt="{{ page.image_alt | escape }}"></figure>
 {% endif %}
 <div class="article-with-ad">
   <div class="article-content">{{ content }}</div>
