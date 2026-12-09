@@ -7,6 +7,8 @@
   <url><loc>https://workwithrizza.com/inquire/</loc></url>
   <url><loc>https://workwithrizza.com/ai-assistant/</loc></url>
   <url><loc>https://workwithrizza.com/blog/</loc></url>
+  <url><loc>https://workwithrizza.com/privacy-policy/</loc></url>
+  <url><loc>https://workwithrizza.com/terms-of-use/</loc></url>
 {% for post in site.industry_updates %}
   <url><loc>{{ post.url | absolute_url | xml_escape }}</loc></url>
 {% endfor %}

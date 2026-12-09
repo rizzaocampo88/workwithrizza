@@ -1,3 +1,5 @@
+---
+---
 <!doctype html>
 <html lang="en">
     <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
@@ -25,6 +27,7 @@
                 <a class="navitem" href="./" aria-current="page">Work with Me</a
                 ><a class="navitem" href="./portfolio/">My Work</a
                 ><a class="navitem" href="./ai-assistant/">AI &amp; Site Info</a
+                ><a class="navitem" href="./blog/">Industry Updates</a
                 ><a data-inquiry-chirp class="cta" href="./inquire/">Let's Talk</a>
             </nav>
         </div>
@@ -89,11 +92,27 @@
                 </p>
             </section>
         </article>
+        {% assign latest_articles = site.industry_updates | sort: "date" | reverse %}
+        {% if latest_articles.size > 0 %}
+        <section class="rule py-4" aria-labelledby="latest-articles">
+            <h2 id="latest-articles">Latest Articles</h2>
+            <div class="row g-3 mt-1">
+                {% for post in latest_articles limit: 3 %}
+                <article class="col-md-4">
+                    <div class="panel h-100">
+                        <h3 class="h5"><a href="{{ post.url | relative_url | escape }}">{{ post.title | escape }}</a></h3>
+                        <p>{{ post.description | default: post.excerpt | strip_html | strip | truncatewords: 35 | escape }}</p>
+                    </div>
+                </article>
+                {% endfor %}
+            </div>
+            <p class="mt-3 mb-0"><a href="./blog/">View all Industry Updates</a></p>
+        </section>
+        {% endif %}
     </main>
     <footer class="mt-4">
         <div class="container wrap py-3">
-            Work with Rizza <span class="mx-2" aria-hidden="true">/</span><a href="./blog/">Industry Updates</a>
-        </div>
+            Work with Rizza <span class="mx-2" aria-hidden="true">/</span><a href="./blog/">Industry Updates</a> <span class="mx-2" aria-hidden="true">/</span><a href="./privacy-policy/">Privacy Policy</a> <span class="mx-2" aria-hidden="true">/</span><a href="./terms-of-use/">Terms of Use</a></div>
     </footer>
     <script>
         (() => {
