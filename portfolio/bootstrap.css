@@ -38,12 +38,3 @@ body{background:var(--navy);color:var(--ink);font:1rem/1.65 system-ui,sans-serif
 .folder-icon svg{position:absolute;inset:0;fill:var(--teal);width:100%}
 .folder-icon b{z-index:1;font-size:.78rem;padding-top:.32rem}
 @media(max-width:991.98px){.hero-photo{max-width:31rem;margin-inline:auto}.hero-photo .portrait{width:120%}}
-
-/* Portfolio overview: experience and folders */
-.portfolio-overview{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,3rem);align-items:start}
-.portfolio-overview>section{min-width:0}
-.portfolio-overview .folder-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-.portfolio-overview .portfolio-folder{min-width:0;overflow-wrap:anywhere}
-.portfolio-overview .folder-icon{flex-shrink:0}
-@media(max-width:991.98px){.portfolio-overview{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:575.98px){.portfolio-overview .folder-grid{grid-template-columns:minmax(0,1fr)}}
