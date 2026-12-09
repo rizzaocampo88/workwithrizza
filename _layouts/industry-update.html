@@ -11,34 +11,29 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4690571526352767"
         crossorigin="anonymous"></script>
 <style>
-.article-cover {
-  text-align: center;
-  margin: 1rem auto;
+.article-cover { margin: 1rem 0; }
+.article-cover button { display:block; width:100%; padding:0; border:0; background:transparent; color:inherit; cursor:zoom-in; }
+.article-cover img { display:block; width:100%; height:250px; max-width:100%; object-fit:cover; object-position:center; transition:height .3s ease; }
+.article-cover button[aria-expanded="true"] img { height:var(--full-height,250px); object-fit:contain; }
+.article-cover button[aria-expanded="true"] { cursor:zoom-out; }
+@media (hover:hover) and (pointer:fine) {
+  .article-cover button:hover img { height:var(--full-height,250px); object-fit:contain; }
 }
-.article-cover img {
-  display: block;
-  width: auto;
-  height: auto;
-  max-width: min(100%, 400px);
-  max-height: 220px;
-  margin: 0 auto;
-  object-fit: contain;
-}
-@media (max-width: 767px) {
-  .article-cover img { max-height: 180px; }
-}
-.article-with-ad {
-  display: grid;
-  gap: 1.5rem;
-}
-.article-with-ad > * {
-  min-width: 0;
-}
-@media (min-width: 992px) {
-  .article-with-ad {
-    grid-template-columns: minmax(0, 1fr) 300px;
-    align-items: start;
-  }
+@media (max-width:991px) { .article-cover img { height:200px; } }
+@media (max-width:767px) { .article-cover img { height:160px; } }
+@media (prefers-reduced-motion:reduce) { .article-cover img { transition:none; } }
+.article-with-ad { display:grid; gap:24px; }
+.article-with-ad > * { min-width:0; }
+.article-content { width:100%; overflow-wrap:anywhere; }
+.article-content p { max-width:none; }
+.article-content figure { margin:1rem 0; text-align:center; }
+.article-content img { max-width:100%; height:auto; }
+.article-content figure img { display:block; margin-inline:auto; }
+.article-with-ad ins[data-ad-status="unfilled"] { display:none !important; }
+.article-with-ad > aside:has(ins[data-ad-status="unfilled"]) { display:none; }
+@media (min-width:992px) {
+  .article-with-ad { grid-template-columns:minmax(0,1fr) 300px; align-items:start; }
+  .article-with-ad:has(> aside ins[data-ad-status="unfilled"]) { grid-template-columns:minmax(0,1fr); }
 }
 </style>
 </head>
@@ -50,7 +45,20 @@
 <h1>{{ page.title | escape }}</h1>
 <p><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time></p>
 {% if page.image and page.image != "" %}
-<figure class="article-cover"><img class="img-fluid rounded" src="{{ page.image | relative_url | escape }}" alt="{{ page.image_alt | escape }}"></figure>
+<figure class="article-cover"><button type="button" aria-expanded="false" aria-label="Toggle full cover image" title="{{ page.image_alt | default: page.title | escape }}"><img class="rounded" src="{{ page.image | relative_url | escape }}" alt="{{ page.image_alt | escape }}" title="{{ page.image_alt | default: page.title | escape }}"></button></figure>
+<script>
+(() => {
+  const button = document.querySelector('.article-cover button');
+  const img = button.querySelector('img');
+  const size = () => {
+    if (img.naturalWidth) button.style.setProperty('--full-height', Math.round(button.clientWidth * img.naturalHeight / img.naturalWidth) + 'px');
+  };
+  img.addEventListener('load', size);
+  if (img.complete) size();
+  window.addEventListener('resize', size);
+  button.addEventListener('click', () => button.setAttribute('aria-expanded', String(button.getAttribute('aria-expanded') !== 'true')));
+})();
+</script>
 {% endif %}
 <div class="article-with-ad">
   <div class="article-content">{{ content }}</div>
@@ -67,6 +75,16 @@
     </script>
   </aside>
 </div>
+<script>
+(() => {
+  document.querySelectorAll('.article-content img').forEach(img => {
+    if (img.getAttribute('title')?.trim()) return;
+    const caption = img.closest('figure')?.querySelector('figcaption')?.textContent.trim();
+    const description = img.getAttribute('alt')?.trim() || caption;
+    if (description) img.setAttribute('title', description);
+  });
+})();
+</script>
 </article>
 </main>
 {% include site-footer.html %}
