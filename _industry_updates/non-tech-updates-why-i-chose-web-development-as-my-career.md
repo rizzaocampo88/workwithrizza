@@ -6,9 +6,14 @@ description: >-
   development journey, the mentors who shaped me and why learning the core still
   matters.
 image: /blog/images/my-first-personal-website.webp
-image_alt: My first custom-built personal website featuring a red and black design.
+image_alt: >-
+  Early personal portfolio website featuring a red and black custom web design,
+  navigation menu and personal introduction.
 published: true
 ---
+<p><small>First website caption:<br>
+My first personal website. Bold colors, Photoshop graphics and a whole lot of curiosity. We all start somewhere! Haha.</small></p>
+
 <p>I wasn't a straight-A student, nor was I particularly studious. But my curiosity about how the internet worked started in high school. I could spend hours building simple websites from scratch.</p>
 
 <h2>Becoming One of the Boys</h2>
