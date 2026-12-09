@@ -12,8 +12,7 @@ image_alt: >-
   navigation menu and personal introduction.
 published: true
 ---
-<p><small>First website caption:<br>
-My first personal website. Bold colors, Photoshop graphics and a whole lot of curiosity. We all start somewhere! Haha.</small></p>
+<p><small><em>My first personal website. Bold colors, Photoshop graphics and a whole lot of curiosity. We all start somewhere! Haha.</em></small></p>
 
 <p>I wasn't a straight-A student, nor was I particularly studious. But my curiosity about how the internet worked started in high school. I could spend hours building simple websites from scratch.</p>
 
