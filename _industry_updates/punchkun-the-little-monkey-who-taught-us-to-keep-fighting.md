@@ -1,5 +1,5 @@
 ---
-title: "Punchkun: The Little Monkey Who Taught Us to Keep Fighting"
+title: "Remembering Punchkun: The Little Monkey Who Inspired Us"
 category: Non-Tech Updates
 date: 2026-12-12
 description: >-
