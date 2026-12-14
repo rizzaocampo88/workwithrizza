@@ -29,7 +29,7 @@ content:
       - { name: image_alt, label: Cover image alt text, type: string }
       - { name: published, label: Publish to website, type: boolean, default: false }
 
-       - name: punchkun_tribute
+      - name: punchkun_tribute
         label: Enable Raining Punchkun
         type: boolean
         default: false
