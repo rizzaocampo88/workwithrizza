@@ -10,9 +10,9 @@ image_alt: >-
   Remembering Punchkun: The Little Monkey Who Inspired Us. Punchkun, Punch the
   Monkey, Ichikawa Zoo, Life Lessons, Remembrance
 published: true
-punchkun_tribute: true
 comments_enabled: true
 comments_closed: false
+punchkun_tribute: true
 ---
 <h2>Punchkun: The Little Monkey Who Taught Us to Keep Fighting</h2>
 July 26, 2025 – December 11, 2026
