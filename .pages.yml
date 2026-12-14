@@ -33,5 +33,15 @@ content:
         label: Enable Raining Punchkun
         type: boolean
         default: false
-        
+
+      - name: comments_enabled
+        label: Enable Comments
+        type: boolean
+        default: false
+
+      - name: comments_closed
+        label: Close New Comments
+        type: boolean
+        default: false
+
       - { name: body, label: Article, type: rich-text, required: true }
