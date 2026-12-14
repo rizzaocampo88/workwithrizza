@@ -10,6 +10,8 @@ image_alt: >-
   Remembering Punchkun: The Little Monkey Who Inspired Us. Punchkun, Punch the
   Monkey, Ichikawa Zoo, Life Lessons, Remembrance
 published: true
+comments_enabled: false
+comments_closed: false
 punchkun_tribute: true
 ---
 <h2>Punchkun: The Little Monkey Who Taught Us to Keep Fighting</h2>

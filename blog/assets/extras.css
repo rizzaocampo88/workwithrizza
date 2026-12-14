@@ -1,0 +1,20 @@
+.blog-comments { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid currentColor; max-width: 760px; }
+.blog-comments [hidden] { display:none !important; }
+.blog-comments label:not(.comment-check) { display:block; margin-top:1rem; }
+.blog-comments .comment-check { display:flex; align-items:flex-start; gap:.5rem; margin:1rem 0; }
+.blog-comments .comment-check input { margin-top:.3rem; flex-shrink:0; }
+.blog-comments .comment-trap { position:absolute; left:-10000px; width:1px; height:1px; overflow:hidden; }
+.blog-comments .comment-entry { padding:1rem 0; border-bottom:1px solid #8885; overflow-wrap:anywhere; }
+.blog-comments .comment-entry p { white-space:pre-wrap; margin:.5rem 0; }
+#punch-rain { position:fixed; inset:0; z-index:9999; pointer-events:none; overflow:hidden; }
+#punch-rain .punch-drop { position:absolute; top:0; height:150px; width:auto; max-width:9vw; object-fit:contain; transform:translate(-50%,-100%); animation:punch-fall var(--duration) linear var(--delay) both; }
+@keyframes punch-fall { to { transform:translate(-50%,100dvh); } }
+#punch-rain .punch-hero { position:absolute; left:50%; top:50%; width:auto; height:auto; max-width:min(76vw,480px); max-height:65dvh; transform:translate(-50%,-50%); animation:punch-arrive .45s ease-out both; }
+@keyframes punch-arrive { from { opacity:0; transform:translate(-50%,-50%) scale(.8); } to { opacity:1; transform:translate(-50%,-50%) scale(1); } }
+#punch-rain .punch-particles { position:absolute; inset:0; width:100%; height:100%; }
+#punch-rain .punch-fallback { animation:punch-fade 2s ease-out forwards; }
+@keyframes punch-fade { to { opacity:0; } }
+@media(max-width:767px){#punch-rain .punch-drop{height:clamp(65px,23vw,150px);max-width:18vw;} #punch-rain .punch-hero{max-width:82vw;max-height:55dvh;}}
+@media(prefers-reduced-motion:reduce){#punch-rain{display:none;}}
+
+#punch-rain canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;}

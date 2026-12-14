@@ -36,6 +36,10 @@
   .article-with-ad:has(> aside ins[data-ad-status="unfilled"]) { grid-template-columns:minmax(0,1fr); }
 }
 </style>
+{% if page.comments_enabled or page.punchkun_tribute %}
+<link rel="stylesheet" href="{{ '/blog/assets/extras.css' | relative_url }}">
+<script defer src="{{ '/blog/assets/extras.js' | relative_url }}"></script>
+{% endif %}
 </head>
 <body>
 <header class="site-head"><div class="container wrap py-3"><a class="fw-bold text-decoration-none text-light" href="{{ '/' | relative_url }}">Work with Rizza</a></div></header>
@@ -85,6 +89,8 @@
   });
 })();
 </script>
+{% if page.comments_enabled %}{% include comments.html %}{% endif %}
+{% if page.punchkun_tribute %}<div id="punch-rain" data-image="{{ '/blog/images/punchkun-wave.gif' | relative_url }}" aria-hidden="true"></div>{% endif %}
 </article>
 </main>
 {% include site-footer.html %}

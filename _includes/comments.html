@@ -1,0 +1,16 @@
+<section id="blog-comments" class="blog-comments" data-article="{{ page.url | escape }}" data-closed="{{ page.comments_closed | default: false }}" data-endpoint="https://script.google.com/macros/s/AKfycbzHMIiEk4EHhYSh36mnv1tjDX-6_JE-4MFlbvx4f9nrtgK7b68dynpXVM_5sdvEHEPH/exec">
+<h2>Leave a comment</h2>
+<p id="comment-status" role="status" aria-live="polite">Loading comments…</p>
+<form id="comment-form" hidden>
+<label for="comment-name">Display name</label><input class="form-control" id="comment-name" name="name" maxlength="80" required>
+<label class="comment-check"><input type="checkbox" name="anonymous"> Comment anonymously (an alias will be assigned)</label>
+<label for="comment-email">Email address (required)</label><input class="form-control" id="comment-email" name="email" type="email" maxlength="254" required>
+<small>Your email address will not be published or displayed publicly.</small>
+<label for="comment-text">Comment (required)</label><textarea class="form-control" id="comment-text" name="comment" rows="5" maxlength="3000" required></textarea>
+<div class="comment-trap" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+<label class="comment-check"><input type="checkbox" name="consent" required> <span>I understand that my comment is moderated and my email is stored privately for comment administration. <a href="{{ '/privacy-policy/' | relative_url }}">Privacy policy</a>.</span></label>
+<button class="btn btn-primary" type="submit">Submit comment</button>
+<p><small>Your comment will appear once approved.</small></p>
+</form>
+<h3>Comments <span id="comment-count"></span></h3><div id="comment-list"></div>
+</section>
