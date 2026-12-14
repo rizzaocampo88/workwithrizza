@@ -1,5 +1,5 @@
 ---
-title: "HeyGen Joins Google’s SynthID: What It Means for AI Video Production"
+title: AI & Creative Marketing
 category: Industry Updates
 date: 2026-12-14
 description: >-
