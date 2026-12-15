@@ -46,12 +46,34 @@ content:
 
       - { name: body, label: Article, type: rich-text, required: true }
 
-      - name: social_image
-        label: Social Sharing Image
-        type: image
+            - name: open_graph
+        label: Open Graph & Social Sharing
+        type: object
         required: false
-      
-      - name: social_image_alt
-        label: Social Sharing Image Alt Text
-        type: string
-        required: false
+        list:
+          max: 1
+          collapsible:
+            collapsed: true
+            summary: Social Sharing Settings
+        fields:
+          - name: title
+            label: Social Sharing Title
+            type: string
+            options:
+              maxlength: 60
+
+          - name: description
+            label: Social Sharing Description
+            type: string
+            options:
+              maxlength: 65
+
+          - name: image
+            label: Social Sharing Image
+            type: image
+
+          - name: image_alt
+            label: Social Image Alt Text
+            type: string
+            options:
+              maxlength: 125
