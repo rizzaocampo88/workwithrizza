@@ -45,3 +45,13 @@ content:
         default: false
 
       - { name: body, label: Article, type: rich-text, required: true }
+
+      - name: social_image
+        label: Social Sharing Image
+        type: image
+        required: false
+      
+      - name: social_image_alt
+        label: Social Sharing Image Alt Text
+        type: string
+        required: false
