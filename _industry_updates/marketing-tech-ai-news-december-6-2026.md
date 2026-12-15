@@ -11,6 +11,8 @@ image_alt: >-
   A laptop displays a search analytics chart with a gap in the data, flanked by
   AI chat cards and three ad creative previews.
 published: true
+open_graph:
+- {}
 ---
 - AI search is making attribution harder. In an IAB survey of 350 U.S. measurement decision-makers, 39% reported losing search query data and 78% reported disruptions in tracking how customers get to a purchase. Paid and organic search were the channels respondents saw as most exposed. 
 

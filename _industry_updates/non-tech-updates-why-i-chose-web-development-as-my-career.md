@@ -11,6 +11,8 @@ image_alt: >-
   Early personal portfolio website featuring a red and black custom web design,
   navigation menu and personal introduction.
 published: true
+open_graph:
+- {}
 ---
 <p><small><em>My first personal website. Bold colors, Photoshop graphics and a whole lot of curiosity. We all start somewhere! Haha.</em></small></p>
 

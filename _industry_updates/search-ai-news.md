@@ -10,6 +10,8 @@ image_alt: >-
   Smartphone with a filter icon over a content feed beside a chat ad carousel
   featuring headphones, a smartwatch, and a camera.
 published: true
+open_graph:
+- {}
 ---
 <h2>Google Discover Targets Low-Quality AI Content as ChatGPT Tests Multi-Image Ads</h2>
 

@@ -14,6 +14,8 @@ published: true
 punchkun_tribute: false
 comments_enabled: false
 comments_closed: false
+open_graph:
+- {}
 ---
 ## HeyGen Joins Google’s SynthID: What It Means for AI Video Production
 

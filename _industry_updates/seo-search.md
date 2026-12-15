@@ -10,6 +10,8 @@ image_alt: >-
   Google December 2026 spam update and its potential impact on organic search
   performance.
 published: true
+open_graph:
+- {}
 ---
 <h2>Google Completes December 2026 Spam Update</h2>
 
