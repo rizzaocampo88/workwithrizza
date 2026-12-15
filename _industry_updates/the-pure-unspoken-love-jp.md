@@ -1,7 +1,5 @@
 ---
-layout: tribute
-lang: ja
-title: "#ThePureUnspokenLove"
+title: "#言葉のいらない純粋な愛"
 category: Non-Tech Updates
 date: 2026-12-15
 description: パンチくんとMiyakoshiさん、Shikanoさんへの追悼と感謝。
