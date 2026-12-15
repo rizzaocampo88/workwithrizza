@@ -1,17 +1,24 @@
-{% assign social_image = page.image | default: '' %}
+{% assign social_image = page.social_image | default: page.image | default: '' %}
+{% if page.social_image == nil or page.social_image == '' %}
+{% if page.url == '/blog/the-pure-unspoken-love/' or page.url == '/blog/the-pure-unspoken-love-jp/' %}
+{% assign social_image = '/blog/images/punch-tribute-social.jpg' %}
+{% endif %}
+{% endif %}
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Work with Rizza">
 <meta property="og:title" content="{{ page.title | escape }}">
 <meta property="og:description" content="{{ page.description | escape }}">
 <meta property="og:url" content="{{ page.url | absolute_url | escape }}">
 <meta property="og:locale" content="{% if page.lang == 'ja' %}ja_JP{% else %}en_US{% endif %}">
-<meta name="twitter:card" content="{% if social_image != '' %}summary_large_image{% else %}summary{% endif %}">
+<meta name="twitter:card" content="{% if social_image != '' %}
+{% assign social_alt = page.social_image_alt | default: page.image_alt | default: page.title %}summary_large_image{% else %}summary{% endif %}">
 <meta name="twitter:title" content="{{ page.title | escape }}">
 <meta name="twitter:description" content="{{ page.description | escape }}">
 {% if social_image != '' %}
+{% assign social_alt = page.social_image_alt | default: page.image_alt | default: page.title %}
 {% assign social_image_url = social_image | absolute_url | replace: ' ', '%20' %}
 <meta property="og:image" content="{{ social_image_url | escape }}">
-<meta property="og:image:alt" content="{{ page.image_alt | default: page.title | escape }}">
+<meta property="og:image:alt" content="{{ social_alt | escape }}">
 <meta name="twitter:image" content="{{ social_image_url | escape }}">
-<meta name="twitter:image:alt" content="{{ page.image_alt | default: page.title | escape }}">
+<meta name="twitter:image:alt" content="{{ social_alt | escape }}">
 {% endif %}
