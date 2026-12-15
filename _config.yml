@@ -5,8 +5,20 @@ collections:
     output: true
     permalink: /blog/:name/
 defaults:
-  - scope:
-      path: ""
-      type: industry_updates
-    values:
-      layout: industry-update
+- scope:
+    path: ''
+    type: industry_updates
+  values:
+    layout: industry-update
+- scope:
+    path: _industry_updates/the-pure-unspoken-love.md
+    type: industry_updates
+  values:
+    layout: tribute
+    lang: en
+- scope:
+    path: _industry_updates/the-pure-unspoken-love-jp.md
+    type: industry_updates
+  values:
+    layout: tribute
+    lang: ja

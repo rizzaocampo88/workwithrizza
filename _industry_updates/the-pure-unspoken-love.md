@@ -1,4 +1,6 @@
 ---
+layout: tribute
+lang: en
 title: "#ThePureUnspokenLove"
 category: Non-Tech Updates
 date: 2026-12-15
@@ -15,12 +17,9 @@ punchkun_tribute: true
 comments_enabled: true
 comments_closed: false
 open_graph:
-  - title: "#PureUnspokenLove"
-    description: A tribute to Punchkun and the love that reached beyond Monkey Mou
-    image: /blog/images/Macaque Moments at the Zoo.png
-    image_alt: >-
-      Tribute banner featuring Punchkun with his keepers, Kosuke Miyakoshi and
-      Shumpei Shikano.
+- image: /blog/images/Macaque Moments at the Zoo.png
+  image_alt: Tribute banner featuring Punchkun with his keepers, Kosuke Miyakoshi
+    and Shumpei Shikano.
 ---
 <div class="punch-tribute"><p class="meta">By Rizza · 24 min read · Excludes videos</p><nav aria-label="Table of contents"><strong>In this tribute</strong><a href="#understanding-otome">Part 1 — Was Otome Really a Bully, or Was She Misunderstood?</a><a href="#miyakoshi-and-shikano">Part 2 — A Thank You to the Two Best Keepers of Punch, Miyakoshi and Shikano</a><a href="#hand-rearing">Part 3 — Why I Felt Their Heartbreak in Hand-Rearing an Animal Since Day One</a><a href="#no-negativity">Part 4 — Negativity Has No Place!</a><a href="#dear-punchkun">Part 5 — My Final Message to Punch</a></nav><section class="part" id="understanding-otome"><details class="parent"><summary>Part 1 — Was Otome Really a Bully, or Was She Misunderstood?</summary><div class="copy"><figure class="media"><iframe allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/cbiKNqZjeBc?start=25&amp;end=32&amp;autoplay=0" title="Komal Agarwal — LallaMera"></iframe><figcaption>Komal Agarwal — LallaMera · <a href="https://www.youtube.com/watch?v=cbiKNqZjeBc" rel="noopener" target="_blank">Original video</a> · 00:25–00:32</figcaption></figure><p>When I first discovered Punch, I fell in love with this sweet little monkey climbing on his keepers, dragging Oranmama around, and trying to find his place among the other macaques.</p>
 <p>Like many others, it was heartbreaking to watch him being chased and disciplined by older monkeys. But instead of seeing Otome as vicious, I wanted to understand why she behaved the way she did.</p>
