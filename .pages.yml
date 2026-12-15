@@ -44,9 +44,7 @@ content:
         type: boolean
         default: false
 
-      - { name: body, label: Article, type: rich-text, required: true }
-
-            - name: open_graph
+      - name: open_graph
         label: Open Graph & Social Sharing
         type: object
         required: false
@@ -77,3 +75,5 @@ content:
             type: string
             options:
               maxlength: 125
+
+      - { name: body, label: Article, type: rich-text, required: true }
