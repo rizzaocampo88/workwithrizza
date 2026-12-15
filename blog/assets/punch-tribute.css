@@ -42,3 +42,20 @@
 .punch-tribute summary {font-size:18px}
 .punch-tribute table {font-size:12px}
 }
+
+
+/* Responsive media, shared by both languages. */
+.punch-tribute .copy {container-type:inline-size;display:flow-root;min-width:0}
+.punch-tribute .media,.punch-tribute .media:has(iframe) {float:right;clear:none;width:clamp(250px,42%,300px);max-width:46%;margin:4px 0 14px 18px}
+.punch-tribute .media iframe {width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;aspect-ratio:16/9!important;display:block}
+.punch-tribute .media.vertical iframe {aspect-ratio:9/16!important}
+.punch-tribute .media.press-video iframe {aspect-ratio:560/309!important}
+.punch-tribute .copy > p {clear:none;min-width:0}
+.punch-tribute .media-note {clear:none}
+.punch-tribute figcaption {overflow-wrap:anywhere}
+@container (max-width:560px) {
+ .punch-tribute .media,.punch-tribute .media:has(iframe) {float:none;width: min(100%,300px);max-width:100%;margin:12px auto 16px}
+}
+@media(max-width:650px) {
+ .punch-tribute .media,.punch-tribute .media:has(iframe) {float:none;width:min(100%,300px);max-width:100%;margin:12px auto 16px}
+}

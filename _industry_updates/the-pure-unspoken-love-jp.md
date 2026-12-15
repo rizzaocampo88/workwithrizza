@@ -1,5 +1,7 @@
 ---
-title: "#言葉のいらない純粋な愛"
+layout: tribute
+lang: ja
+title: "#ThePureUnspokenLove"
 category: Non-Tech Updates
 date: 2026-12-15
 description: パンチくんとMiyakoshiさん、Shikanoさんへの追悼と感謝。
@@ -12,7 +14,7 @@ punchkun_tribute: true
 comments_enabled: true
 comments_closed: false
 ---
-<div class="punch-tribute"><p class="meta">著者：Rizza · 動画の視聴時間を除く</p><nav aria-label="Table of contents"><strong>目次</strong><a href="#understanding-otome">Part 1 — Otomeは本当にいじめっ子だったのでしょうか。それとも、誤解されていたのでしょうか。</a><a href="#miyakoshi-and-shikano">Part 2 — パンチの最高の飼育員、MiyakoshiさんとShikanoさんへの感謝</a><a href="#hand-rearing">Part 3 — 生まれたその日から動物を人工哺育してきたお二人の悲しみが、なぜ私にも痛いほど分かるのか</a><a href="#no-negativity">Part 4 — 否定的な声に、この追悼文での居場所はありません</a><a href="#dear-punchkun">Part 5 — パンチへの最後のメッセージ</a></nav><section class="part" id="understanding-otome"><details class="parent"><summary>Part 1 — Otomeは本当にいじめっ子だったのでしょうか。それとも、誤解されていたのでしょうか。</summary><div class="copy"><figure class="media"><iframe allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/cbiKNqZjeBc?start=25&amp;end=32&amp;autoplay=0" title="Komal Agarwal — LallaMera"></iframe><figcaption>Komal Agarwal — LallaMera · <a href="https://www.youtube.com/watch?v=cbiKNqZjeBc" rel="noopener" target="_blank">元の動画</a> · 00:25–00:32</figcaption></figure><p>私が初めてパンチのことを知ったとき、飼育員さんたちによじ登ったり、Oranmamaを引きずって歩いたり、ほかのニホンザルたちの中で自分の居場所を見つけようと頑張ったりする、この愛らしい小さなお猿さんに心を奪われました。</p>
+<div class="punch-tribute"><p class="meta">著者：Rizza · 動画の視聴時間を除く</p><nav aria-label="Table of contents"><strong>目次</strong><a href="#understanding-otome">Part 1 — Otomeは本当にいじめっ子だったのでしょうか。それとも、誤解されていたのでしょうか。</a><a href="#miyakoshi-and-shikano">Part 2 — パンチの最高の飼育員、MiyakoshiさんとShikanoさんへの感謝</a><a href="#hand-rearing">Part 3 — 生まれたその日から動物を人工哺育してきたお二人の悲しみが、なぜ私にも痛いほど分かるのか</a><a href="#no-negativity">Part 4 — ネガティブな声に居場所はありません！</a><a href="#dear-punchkun">Part 5 — パンチへの最後のメッセージ</a></nav><section class="part" id="understanding-otome"><details class="parent"><summary>Part 1 — Otomeは本当にいじめっ子だったのでしょうか。それとも、誤解されていたのでしょうか。</summary><div class="copy"><figure class="media"><iframe allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/cbiKNqZjeBc?start=25&amp;end=32&amp;autoplay=0" title="Komal Agarwal — LallaMera"></iframe><figcaption>Komal Agarwal — LallaMera · <a href="https://www.youtube.com/watch?v=cbiKNqZjeBc" rel="noopener" target="_blank">元の動画</a> · 00:25–00:32</figcaption></figure><p>私が初めてパンチのことを知ったとき、飼育員さんたちによじ登ったり、Oranmamaを引きずって歩いたり、ほかのニホンザルたちの中で自分の居場所を見つけようと頑張ったりする、この愛らしい小さなお猿さんに心を奪われました。</p>
 <p>多くの人と同じように、年上のお猿さんたちに追いかけられたり、叱られたりするパンチの姿を見るのは、胸が痛むものでした。しかし、Otomeを残酷な存在と決めつけるのではなく、なぜ彼女がそのような行動を取ったのかを理解したいと思いました。</p>
 <p>彼女の過去を知ることで、私の見方も変わりました。パンチを愛するということは、人間の感情だけですべてを判断するのではなく、パンチが属していた世界を理解しようとすることでもあるのだと気づきました。</p>
 <p>私はニホンザルの専門家でも、動物行動学の専門家でもありません。私たちが十分に理解していない世界について、人間の感情だけを根拠に結論を出すのではなく、記録された研究、経験豊富な飼育員さんたちの直接の証言、そして実際に観察できる行動を根拠に考えたいと思っています。</p>
@@ -72,7 +74,7 @@ comments_closed: false
 <li><a href="https://a-z-animals.com/articles/punch-monkey-life-troop-stuffed-orangutan/">https://a-z-animals.com/articles/punch-monkey-life-troop-stuffed-orangutan/</a></li>
 <li><a href="https://www.tokyo-sports.co.jp/articles/-/387357">https://www.tokyo-sports.co.jp/articles/-/387357</a></li>
 </ul>
-</div></details><details class="child"><summary>04. 「いじめっ子」というレッテルを超えてOtomeを理解する</summary><div class="copy"><p>OtomeとRyuの昔の写真を見たとき、私はすぐにRyuがパンチに似ていることに気づきました。</p>
+</div></details><details class="child"><summary>04. 「いじめっ子」というレッテルを超えてOtomeを理解する</summary><div class="copy"><figure class="media"><img src="/blog/images/punch-tribute/otome-ryu-illustration.webp" alt="Otome and Ryu illustration"/><figcaption>AI生成イラスト：筆者のユーモアを交えた想像であり、実際の出来事ではありません。</figcaption></figure><p>OtomeとRyuの昔の写真を見たとき、私はすぐにRyuがパンチに似ていることに気づきました。</p>
 <p class="media-note">一瞬、Otomeが「えっ、昔の友達のRyuが生まれ変わったの？」と思っている姿を、冗談交じりに想像してしまいました。😅</p>
 <p>冗談はさておき、OtomeとRyuの関係を知ったことで、Otomeに対する私の見方は変わりました。</p>
 <p class="media-note">Matsuuraさんの記録によると、OtomeがRyuのアンパンマンのぬいぐるみを引き裂いた後、Otomeには、Ryuがニホンザルの仲間との生活に慣れるための手助けをする役割が与えられました。Otomeの助けと飼育員さんたちの粘り強い努力によって、Ryuは無事に群れに戻ることができました。</p>
@@ -151,7 +153,7 @@ comments_closed: false
 <p>それは、生まれたばかりの動物を生まれたその日から人の手で育てることに伴う気持ちや、どれほど多くの犠牲が必要なのかを、私自身も知っていたからかもしれません。</p>
 <p>私の場合は、自宅という安心できる環境での個人的な経験でした。しかし、お二人にとっては、それが仕事の一環でした。だからこそ、情が移らないようにすることは、なおさら難しかったのではないかと私は思います。</p>
 <p>小さな命が生きていくために自分を頼りにしているとき、仕事としての責任と個人的な感情の間に、どうやって一線を引くことができるのでしょうか。</p>
-<details class="child"><summary>01. お二人が引き受けた責任</summary><div class="copy"><p>2018年、私の愛犬であるチワワが初めて母親になりました。難産となり、緊急帝王切開を受けることになりました。</p>
+<details class="child"><summary>01. お二人が引き受けた責任</summary><div class="copy"><figure class="media"><img src="/blog/images/punch-tribute/keepers-punch-edited.webp" alt="Miyakoshi, Shikano and Punch"/><figcaption>Miyakoshiさん、Shikanoさんとパンチ（AI編集画像、元画像の出典未確認）。</figcaption></figure><p>2018年、私の愛犬であるチワワが初めて母親になりました。難産となり、緊急帝王切開を受けることになりました。</p>
 <p>自宅に戻ったとき、母性本能が自然に働くものだと思っていました。しかし、まだ手術からの回復途中だったため、子犬たちの世話を十分にすることができませんでした。</p>
 <p>その経験があったからこそ、パンチの実の母親に対する見方も変わりました。時には、さまざまな事情によって、母親が生まれたばかりのわが子に必要な世話をしてあげられないこともあります。大切なのは、誰かが手を差し伸べ、その小さな命に生きるチャンスを与えることだと思います。</p>
 <p>子犬たちが十分な栄養を取り、生きていくための体力を維持できるよう、2時間おきにミルクを与えていた長い夜のことを、今でも覚えています。</p>
@@ -161,10 +163,10 @@ comments_closed: false
 <p>冗談はさておき、お二人には動物園での日々の業務もありました。それに加えて、特別な配慮や栄養、細やかな世話を必要とする小さなお猿さんを育てながら、少しずつ群れに戻れるように準備を進めなければなりませんでした。</p>
 <p>お二人は、パンチの命を守り、健やかに育てるために時間と労力を注ぎながら、パンチが本来生きるべき世界で未来を歩んでいけるよう、準備をしてくださっていました。</p>
 <p>そして、その責任を引き受けると決めたとき、その先にどのような未来が待っているのかは、お二人にも予想できなかったことだと思います。</p>
-</div></details><details class="child"><summary>02. Miyakoshiさん ― 自分の仕事を心から愛する人</summary><div class="copy"><p>2026年4月22日、私は市川市の公式YouTubeチャンネルで公開されたインタビューを、自分のFacebookアカウントでシェアしました。</p>
+</div></details><details class="child"><summary>02. Miyakoshiさん ― 自分の仕事を心から愛する人</summary><div class="copy"><figure class="media"><img alt="Rizza — personal Facebook post, April 22, 2026 (original screenshot; keeper identification corrected in text)." src="/blog/images/punch-tribute/personal-1.webp"/><figcaption>Rizza — personal Facebook post, April 22, 2026 (original screenshot; keeper identification corrected in text).</figcaption></figure><p>2026年4月22日、私は市川市の公式YouTubeチャンネルで公開されたインタビューを、自分のFacebookアカウントでシェアしました。</p>
 <p>私も転職して動物園の飼育員になりたい、なんて冗談まで言っていました（笑）。</p>
 <p>Miyakoshiさんが、なぜ飼育員という仕事が好きなのかを語る姿を見て、私はそのお仕事に対して、さらに深い敬意を抱くようになりました。</p>
-<p>自然に対する純粋な愛情、動物たちとのつながり、そして仕事を通じて感じる心の安らぎが、私の心に響きました。</p>
+<p>自然に対する純粋な愛情、動物たちとのつながり、そして仕事を通じて感じる心の安らぎが、私の心に響きました。</p><figure class="media media-left"><iframe allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/A3UiBjwT6TA?start=205&amp;autoplay=0" title="Ichikawa City official interview · 03:09 onwards"></iframe><figcaption>Ichikawa City official interview · 03:25 onwards · <a href="https://www.youtube.com/watch?v=A3UiBjwT6TA" rel="noopener" target="_blank">元の動画</a></figcaption></figure>
 <p>すべての動物たちの健康を守るために、どれほどの努力が必要なのかを語るMiyakoshiさんの話を聞いて、この仕事がどれほどご自身にとって大切なものなのかを実感しました。</p>
 <p>それは、パンチだけのことではありませんでした。すべての動物たちに対する思いでした。</p>
 <p>また、私が素敵だと思ったのは、パンチが自分自身にもたくさんのものを与えてくれたことを、Miyakoshiさんが認めていたことです。インタビューを通して私が感じたのは、パンチが、動物を育てるという仕事について、より多くのことを経験し、その仕事について広く伝える機会を与えてくれたということです。</p>
@@ -172,15 +174,15 @@ comments_closed: false
 <p>パンチは一言も話すことなく、パパたちがどれほど一生懸命働いているのかを、まるで誇らしげに私たちに見せてくれました。それは、自分の世話だけでなく、動物園のほかの動物たちに対する責任を果たす姿でもありました。</p>
 <p>世界中の人々がパンチのことを知りました。そしてパンチを通して、パンチが最も支えを必要としていたときに、そばにいてくれたお二人のことも知ることができました。</p>
 <p>パンチは、自分の世界を知る手助けをしてくれた人たちの存在を、世界中の人々に知ってもらうきっかけを作ってくれました。</p>
-<figure class="media"><img alt="Rizza — personal Facebook post, April 22, 2026 (original screenshot; keeper identification corrected in text)." src="/blog/images/punch-tribute/personal-1.webp"/><figcaption>Rizza — personal Facebook post, April 22, 2026 (original screenshot; keeper identification corrected in text).</figcaption></figure>
-<figure class="media"><iframe allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/A3UiBjwT6TA?start=205&amp;autoplay=0" title="Ichikawa City official interview · 03:09 onwards"></iframe><figcaption>Ichikawa City official interview · 03:25 onwards · <a href="https://www.youtube.com/watch?v=A3UiBjwT6TA" rel="noopener" target="_blank">元の動画</a></figcaption></figure>
-</div></details><details class="child"><summary>03. Shikanoさん ― 甘やかしてくれるパパ</summary><div class="copy"><p>私がShikanoさんの素敵だと思ったところは、パンチが成長の節目を迎えるたびに、心から喜んでいる姿でした。</p>
+
+
+</div></details><details class="child"><summary>03. Shikanoさん ― 甘やかしてくれるパパ</summary><div class="copy"><figure class="media vertical"><iframe allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.facebook.com/plugins/video.php?height=444&amp;href=https%3A%2F%2Fwww.facebook.com%2Freel%2F4451488758455928%2F&amp;show_text=false&amp;width=250&amp;t=0" title="Shikano feeding Punch — Punch page"></iframe><figcaption>Shikanoさんの給餌 — Punch page · <a href="https://www.facebook.com/61577432800048/videos/4451488758455928/" rel="noopener" target="_blank">元の動画</a></figcaption></figure><p>私がShikanoさんの素敵だと思ったところは、パンチが成長の節目を迎えるたびに、心から喜んでいる姿でした。</p>
 <p>私が見た動画では、Shikanoさんはどちらかというとパンチに甘いパパのように見えました。パンチのちょっとしたわがままも受け入れてくれる、甘やかし上手なパパです（笑）。</p>
 <p>お二人がパンチにごはんをあげる様子を見るのが、いつも楽しみでした。私たちの大切なパンチは、自分が何を欲しいのか、ちゃんと分かっていました。</p>
 <p>パパがリンゴではなくキャベツを持っていると、パンチは見向きもしないのでした。</p>
 <p>Shikanoさんがパンチにごはんをあげている、ある動画を今でも覚えています。私たちの大切なパンチは、キャベツよりもリンゴのほうにずっと興味があるようでした。😂</p>
 <p>私たちの小さな男の子は、ごはんの時間になると、自分が何を食べたいのか、ちゃんと分かっていたようですね！</p>
-<figure class="media vertical"><iframe allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.facebook.com/plugins/video.php?height=476&amp;href=https%3A%2F%2Fwww.facebook.com%2Freel%2F4451488758455928%2F&amp;show_text=false&amp;width=267&amp;t=0" title="Shikano feeding Punch — Facebook source; uploader credit pending"></iframe><figcaption>Shikano feeding Punch — Facebook source; uploader credit pending · <a href="https://www.facebook.com/61577432800048/videos/4451488758455928/" rel="noopener" target="_blank">元の動画</a></figcaption></figure>
+
 <p>こうした何気ないひとときが、私にたくさんの喜びを与えてくれました。</p>
 <p>でも、私が何よりも好きだったのは、パンチが自分の力で何かを成し遂げるたびに見せる、Shikanoさんのうれしそうな姿でした。</p>
 <p>人間のパパたちにしがみつくパンチの姿も本当に愛らしかったですが、少しずつ自立していく姿は、それ以上に喜ぶべきことだったと思います。</p>
@@ -234,8 +236,8 @@ comments_closed: false
 <p>朝起きて、パンチの新しい情報を探していた日々が恋しいです。</p>
 <p>私たちの大切なパンチが旅立ったことを知った12月11日以来、朝が以前とは少し違うものになってしまいました。</p>
 <p>Yasunagaさんの記者会見で、パンチの最期の数時間の様子や、「頑張れ」と声をかけ続けていたことについてのお話を聞いたとき、皆さんの痛みが私にも伝わってきました。</p>
-<figure class="media"><iframe allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.facebook.com/plugins/video.php?height=309&amp;href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1520036403379039%2F&amp;show_text=false&amp;width=560&amp;t=0" title="The Ashish Bamrada — Yasunaga press conference · seek to 00:32 manually"></iframe><figcaption>The Ashish Bamrada — Yasunaga press conference · seek to 00:32 manually · <a href="https://www.facebook.com/reel/1520036403379039" rel="noopener" target="_blank">元の動画</a></figcaption></figure>
-<figure class="media"><img alt="Press conference screenshot supplied by Rizza — translated caption." src="/blog/images/punch-tribute/personal-4.webp"/><figcaption>Press conference screenshot supplied by Rizza — translated caption.</figcaption></figure>
+<figure class="media media-left press-video"><iframe allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.facebook.com/plugins/video.php?height=138&amp;href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1520036403379039%2F&amp;show_text=false&amp;width=250&amp;t=0" title="The Ashish Bamrada — Yasunaga press conference · seek to 00:32 manually"></iframe><figcaption>The Ashish Bamrada — Yasunaga press conference · seek to 00:32 manually · <a href="https://www.facebook.com/reel/1520036403379039" rel="noopener" target="_blank">元の動画</a></figcaption></figure>
+
 <p>私たちは、同じ痛みを分かち合う仲間のようなものですね。</p>
 <p>もしMiyakoshiさんとShikanoさんにお会いできる機会があったら、きっと私は、一緒にお酒でも飲みませんかとお誘いすると思います。</p>
 <p>パンチについてインタビューをするためではなく、ただ、お二人の本当の気持ちに耳を傾けたいのです。</p>
@@ -289,7 +291,7 @@ comments_closed: false
 <p>お二人にとって何よりの喜びは、自分たちがパンチに注いだ愛情を、パンチがその先へとつないでいく姿を見ることだったのかもしれません。</p>
 <p>誰かを愛するということは、時には、その相手の幸せの中心に自分がいる必要はないと受け入れることでもあります。</p>
 <p>#ThePureUnspokenLove</p>
-</div></details></section><section class="part" id="no-negativity"><details class="parent"><summary>Part 4 — 否定的な声に、この追悼文での居場所はありません</summary><div class="copy"><p>動物園や飼育員さんたちに対する数え切れないほどの非難を目にしてきました。実際に苦労し、さまざまな犠牲を払い、動物たちの世話をする責任を担っているわけでもない人たちが、いとも簡単に他人を裁くことに、私は憤りを感じます。</p>
+</div></details></section><section class="part" id="no-negativity"><details class="parent"><summary>Part 4 — ネガティブな声に居場所はありません！</summary><div class="copy"><p>動物園や飼育員さんたちに対する数え切れないほどの非難を目にしてきました。実際に苦労し、さまざまな犠牲を払い、動物たちの世話をする責任を担っているわけでもない人たちが、いとも簡単に他人を裁くことに、私は憤りを感じます。</p>
 <p>動物福祉のために真剣に声を上げることと、ただ批判する材料を探すことは、まったく別のことです。</p>
 <p>でも、そういう人たちについて語るのは、もうこれで終わりにします。この追悼文に、その人たちのための場所はありません。</p>
 <p>この追悼文は、パンチ、Miyakoshiさん、そしてShikanoさんを称えるためのものです。パンチ、Miyakoshiさん、そしてShikanoさんを取り巻く否定的な声を取り上げるためのものではありません。</p>
