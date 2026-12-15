@@ -1,6 +1,4 @@
 ---
-layout: tribute
-lang: ja
 title: "#ThePureUnspokenLove"
 category: Non-Tech Updates
 date: 2026-12-15
@@ -13,6 +11,11 @@ published: true
 punchkun_tribute: true
 comments_enabled: true
 comments_closed: false
+social_image: /blog/images/Macaque Moments at the Zoo.png
+social_image_alt: >-
+  Tribute to Punchkun, the beloved Japanese macaque from Ichikawa City Zoo,
+  celebrating his special bond with zookeepers Kosuke Miyakoshi and Shumpei
+  Shikano.
 ---
 <div class="punch-tribute"><p class="meta">著者：Rizza · 動画の視聴時間を除く</p><nav aria-label="Table of contents"><strong>目次</strong><a href="#understanding-otome">Part 1 — Otomeは本当にいじめっ子だったのでしょうか。それとも、誤解されていたのでしょうか。</a><a href="#miyakoshi-and-shikano">Part 2 — パンチの最高の飼育員、MiyakoshiさんとShikanoさんへの感謝</a><a href="#hand-rearing">Part 3 — 生まれたその日から動物を人工哺育してきたお二人の悲しみが、なぜ私にも痛いほど分かるのか</a><a href="#no-negativity">Part 4 — ネガティブな声に居場所はありません！</a><a href="#dear-punchkun">Part 5 — パンチへの最後のメッセージ</a></nav><section class="part" id="understanding-otome"><details class="parent"><summary>Part 1 — Otomeは本当にいじめっ子だったのでしょうか。それとも、誤解されていたのでしょうか。</summary><div class="copy"><figure class="media"><iframe allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/cbiKNqZjeBc?start=25&amp;end=32&amp;autoplay=0" title="Komal Agarwal — LallaMera"></iframe><figcaption>Komal Agarwal — LallaMera · <a href="https://www.youtube.com/watch?v=cbiKNqZjeBc" rel="noopener" target="_blank">元の動画</a> · 00:25–00:32</figcaption></figure><p>私が初めてパンチのことを知ったとき、飼育員さんたちによじ登ったり、Oranmamaを引きずって歩いたり、ほかのニホンザルたちの中で自分の居場所を見つけようと頑張ったりする、この愛らしい小さなお猿さんに心を奪われました。</p>
 <p>多くの人と同じように、年上のお猿さんたちに追いかけられたり、叱られたりするパンチの姿を見るのは、胸が痛むものでした。しかし、Otomeを残酷な存在と決めつけるのではなく、なぜ彼女がそのような行動を取ったのかを理解したいと思いました。</p>
