@@ -1,4 +1,6 @@
 ---
+layout: tribute
+lang: ja
 title: "#ThePureUnspokenLove"
 category: Non-Tech Updates
 date: 2026-12-15
@@ -12,7 +14,7 @@ punchkun_tribute: true
 comments_enabled: true
 comments_closed: false
 ---
-<div class="punch-tribute"><p class="meta">著者：Rizza · 動画の視聴時間を除く</p><nav aria-label="Table of contents"><strong>目次</strong><a href="#understanding-otome">Part 1 — Otomeは本当にいじめっ子だったのでしょうか。それとも、誤解されていたのでしょうか。</a><a href="#miyakoshi-and-shikano">Part 2 — パンチの最高の飼育員、MiyakoshiさんとShikanoさんへの感謝</a><a href="#hand-rearing">Part 3 — 生まれたその日から動物を人工哺育してきたお二人の悲しみが、なぜ私にも痛いほど分かるのか</a><a href="#no-negativity">Part 4 — 否定的な声に、この追悼文での居場所はありません</a><a href="#dear-punchkun">Part 5 — パンチへの最後のメッセージ</a></nav><section class="part" id="understanding-otome"><details class="parent"><summary>Part 1 — Otomeは本当にいじめっ子だったのでしょうか。それとも、誤解されていたのでしょうか。</summary><div class="copy"><button aria-label="この部分のリンクをコピー" class="copylink" data-anchor="understanding-otome">リンクをコピー</button><figure class="media"><iframe allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/cbiKNqZjeBc?start=25&amp;end=32&amp;autoplay=0" title="Komal Agarwal — LallaMera"></iframe><figcaption>Komal Agarwal — LallaMera · <a href="https://www.youtube.com/watch?v=cbiKNqZjeBc" rel="noopener" target="_blank">元の動画</a> · 00:25–00:32</figcaption></figure><p>私が初めてパンチのことを知ったとき、飼育員さんたちによじ登ったり、Oranmamaを引きずって歩いたり、ほかのニホンザルたちの中で自分の居場所を見つけようと頑張ったりする、この愛らしい小さなお猿さんに心を奪われました。</p>
+<div class="punch-tribute"><p class="meta">著者：Rizza · 動画の視聴時間を除く</p><nav aria-label="Table of contents"><strong>目次</strong><a href="#understanding-otome">Part 1 — Otomeは本当にいじめっ子だったのでしょうか。それとも、誤解されていたのでしょうか。</a><a href="#miyakoshi-and-shikano">Part 2 — パンチの最高の飼育員、MiyakoshiさんとShikanoさんへの感謝</a><a href="#hand-rearing">Part 3 — 生まれたその日から動物を人工哺育してきたお二人の悲しみが、なぜ私にも痛いほど分かるのか</a><a href="#no-negativity">Part 4 — 否定的な声に、この追悼文での居場所はありません</a><a href="#dear-punchkun">Part 5 — パンチへの最後のメッセージ</a></nav><section class="part" id="understanding-otome"><details class="parent"><summary>Part 1 — Otomeは本当にいじめっ子だったのでしょうか。それとも、誤解されていたのでしょうか。</summary><div class="copy"><figure class="media"><iframe allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/cbiKNqZjeBc?start=25&amp;end=32&amp;autoplay=0" title="Komal Agarwal — LallaMera"></iframe><figcaption>Komal Agarwal — LallaMera · <a href="https://www.youtube.com/watch?v=cbiKNqZjeBc" rel="noopener" target="_blank">元の動画</a> · 00:25–00:32</figcaption></figure><p>私が初めてパンチのことを知ったとき、飼育員さんたちによじ登ったり、Oranmamaを引きずって歩いたり、ほかのニホンザルたちの中で自分の居場所を見つけようと頑張ったりする、この愛らしい小さなお猿さんに心を奪われました。</p>
 <p>多くの人と同じように、年上のお猿さんたちに追いかけられたり、叱られたりするパンチの姿を見るのは、胸が痛むものでした。しかし、Otomeを残酷な存在と決めつけるのではなく、なぜ彼女がそのような行動を取ったのかを理解したいと思いました。</p>
 <p>彼女の過去を知ることで、私の見方も変わりました。パンチを愛するということは、人間の感情だけですべてを判断するのではなく、パンチが属していた世界を理解しようとすることでもあるのだと気づきました。</p>
 <p>私はニホンザルの専門家でも、動物行動学の専門家でもありません。私たちが十分に理解していない世界について、人間の感情だけを根拠に結論を出すのではなく、記録された研究、経験豊富な飼育員さんたちの直接の証言、そして実際に観察できる行動を根拠に考えたいと思っています。</p>
@@ -147,7 +149,7 @@ comments_closed: false
 <li><a href="https://www.youtube.com/shorts/o8uVYVwYuV4">https://www.youtube.com/shorts/o8uVYVwYuV4</a></li>
 <li>Supplementary community sources: <a href="https://www.reddit.com/r/punchthemonkey/comments/1rzhaxg/gori_the_first_handreared_japanese_macaque/">https://www.reddit.com/r/punchthemonkey/comments/1rzhaxg/gori_the_first_handreared_japanese_macaque/</a> and <a href="https://www.reddit.com/r/punchthemonkey/comments/1rzi96z/otome_second_handreared_macaque/">https://www.reddit.com/r/punchthemonkey/comments/1rzi96z/otome_second_handreared_macaque/</a></li>
 </ul>
-</div></details></div></details></section><section class="part" id="miyakoshi-and-shikano"><details class="parent"><summary>Part 2 — パンチの最高の飼育員、MiyakoshiさんとShikanoさんへの感謝</summary><div class="copy"><button aria-label="この部分のリンクをコピー" class="copylink" data-anchor="miyakoshi-and-shikano">リンクをコピー</button><p>私が初めてパンチのことを知ったとき、心を奪われたのは、この愛らしい小さなお猿さんだけではありませんでした。パンチを育てたお二人、MiyakoshiさんとShikanoさんにも、深い敬意と感謝の気持ちを抱くようになりました。</p>
+</div></details></div></details></section><section class="part" id="miyakoshi-and-shikano"><details class="parent"><summary>Part 2 — パンチの最高の飼育員、MiyakoshiさんとShikanoさんへの感謝</summary><div class="copy"><p>私が初めてパンチのことを知ったとき、心を奪われたのは、この愛らしい小さなお猿さんだけではありませんでした。パンチを育てたお二人、MiyakoshiさんとShikanoさんにも、深い敬意と感謝の気持ちを抱くようになりました。</p>
 <p>それは、生まれたばかりの動物を生まれたその日から人の手で育てることに伴う気持ちや、どれほど多くの犠牲が必要なのかを、私自身も知っていたからかもしれません。</p>
 <p>私の場合は、自宅という安心できる環境での個人的な経験でした。しかし、お二人にとっては、それが仕事の一環でした。だからこそ、情が移らないようにすることは、なおさら難しかったのではないかと私は思います。</p>
 <p>小さな命が生きていくために自分を頼りにしているとき、仕事としての責任と個人的な感情の間に、どうやって一線を引くことができるのでしょうか。</p>
@@ -276,7 +278,7 @@ comments_closed: false
 <p>パンチを愛してくださって、ありがとうございます。</p>
 <p>私たちにパンチというかけがえのない存在を届けてくださって、本当にありがとうございます。</p>
 <p>#ThePureUnspokenLove</p>
-</div></details></section><section class="part" id="hand-rearing"><details class="parent"><summary>Part 3 — 生まれたその日から動物を人工哺育してきたお二人の悲しみが、なぜ私にも痛いほど分かるのか</summary><div class="copy"><button aria-label="この部分のリンクをコピー" class="copylink" data-anchor="hand-rearing">リンクをコピー</button><p>2018年、私自身もさまざまな困難を抱えていた頃、愛犬のチワワ、Channelが緊急帝王切開を受けたため、生まれたばかりの子犬たちを人の手で育てることになりました。</p>
+</div></details></section><section class="part" id="hand-rearing"><details class="parent"><summary>Part 3 — 生まれたその日から動物を人工哺育してきたお二人の悲しみが、なぜ私にも痛いほど分かるのか</summary><div class="copy"><p>2018年、私自身もさまざまな困難を抱えていた頃、愛犬のチワワ、Channelが緊急帝王切開を受けたため、生まれたばかりの子犬たちを人の手で育てることになりました。</p>
 <p>2時間おきにミルクを与えていました。懸命に世話をしましたが、4頭のうち2頭は生まれてから3日後に亡くなりました。悲しかったですが、残された2頭のためにも、前に進まなければなりませんでした。</p>
 <figure class="media"><img alt="Loki — Rizza’s personal photo collection; surrounding clutter edited." src="/blog/images/punch-tribute/personal-5.webp"/><figcaption>Loki — Rizza’s personal photo collection; surrounding clutter edited.</figcaption></figure>
 <p>そのうちの1頭がLokiです。今では8歳になりましたが、いまだに自分は子犬だと思っているようです（笑）。</p>
@@ -289,12 +291,12 @@ comments_closed: false
 <p>お二人にとって何よりの喜びは、自分たちがパンチに注いだ愛情を、パンチがその先へとつないでいく姿を見ることだったのかもしれません。</p>
 <p>誰かを愛するということは、時には、その相手の幸せの中心に自分がいる必要はないと受け入れることでもあります。</p>
 <p>#ThePureUnspokenLove</p>
-</div></details></section><section class="part" id="no-negativity"><details class="parent"><summary>Part 4 — 否定的な声に、この追悼文での居場所はありません</summary><div class="copy"><button aria-label="この部分のリンクをコピー" class="copylink" data-anchor="no-negativity">リンクをコピー</button><p>動物園や飼育員さんたちに対する数え切れないほどの非難を目にしてきました。実際に苦労し、さまざまな犠牲を払い、動物たちの世話をする責任を担っているわけでもない人たちが、いとも簡単に他人を裁くことに、私は憤りを感じます。</p>
+</div></details></section><section class="part" id="no-negativity"><details class="parent"><summary>Part 4 — 否定的な声に、この追悼文での居場所はありません</summary><div class="copy"><p>動物園や飼育員さんたちに対する数え切れないほどの非難を目にしてきました。実際に苦労し、さまざまな犠牲を払い、動物たちの世話をする責任を担っているわけでもない人たちが、いとも簡単に他人を裁くことに、私は憤りを感じます。</p>
 <p>動物福祉のために真剣に声を上げることと、ただ批判する材料を探すことは、まったく別のことです。</p>
 <p>でも、そういう人たちについて語るのは、もうこれで終わりにします。この追悼文に、その人たちのための場所はありません。</p>
 <p>この追悼文は、パンチ、Miyakoshiさん、そしてShikanoさんを称えるためのものです。パンチ、Miyakoshiさん、そしてShikanoさんを取り巻く否定的な声を取り上げるためのものではありません。</p>
 
-</div></details></section><section class="part" id="dear-punchkun"><h2>Part 5 — パンチへの最後のメッセージ</h2><div class="copy"><button aria-label="この部分のリンクをコピー" class="copylink" data-anchor="dear-punchkun">リンクをコピー</button><p>パンチ、本当にありがとう！</p>
+</div></details></section><section class="part" id="dear-punchkun"><h2>Part 5 — パンチへの最後のメッセージ</h2><div class="copy"><p>パンチ、本当にありがとう！</p>
 <p>こんなにも短い間に、あなたは世界中の人々をつないでくれました。そして、人々の心にある優しさを引き出してくれました。私たちの言葉を話すことも、理解することもなかったかもしれませんが、あなたの成長を支え、仲間たちの中に自分の居場所を見つけられるようにしてくれた人たちに、あなたなりの感謝の気持ちを抱いていたのだと信じたいです。</p>
 <p>あなたは世界中の人々を一つにし、あなたを育てた飼育員さんたちに会いに行くことや、あなたが暮らした場所を訪れることの素晴らしさを教えてくれました。サル山の住民たちのことも紹介してくれました。だから、あなたがいなくなった今でも、私たちはどの子たちを見守り、大切に思えばいいのかを知っています。</p>
 <p>私の朝の #HappyPill になってくれて、ありがとう。</p>
