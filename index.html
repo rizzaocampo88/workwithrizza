@@ -88,7 +88,13 @@
         <section class="rule py-4" aria-labelledby="latest-articles">
             <h2 id="latest-articles">Latest Articles</h2>
             <div class="row g-3 mt-1">
-                {% for post in latest_articles limit: 3 %}
+                {% assign visible_count = 0 %}
+                {% for post in latest_articles %}
+                {% if post.slug == "the-pure-unspoken-love-jp" or post.url contains "/the-pure-unspoken-love-jp/" %}
+                    {% continue %}
+                {% endif %}
+                {% if visible_count >= 3 %}{% break %}{% endif %}
+                {% assign visible_count = visible_count | plus: 1 %}
                 <article class="col-md-4">
                     <div class="panel h-100">
                         <h3 class="h5"><a href="{{ post.url | relative_url | escape }}">{{ post.title | escape }}</a></h3>
