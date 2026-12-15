@@ -16,6 +16,9 @@
 {% if updates.size > 0 %}
 <section class="row g-3 mt-4" aria-label="Latest articles">
 {% for post in updates %}
+  {% if post.slug == "the-pure-unspoken-love-jp" or post.url contains "/the-pure-unspoken-love-jp/" %}
+    {% continue %}
+  {% endif %}
   <article class="col-md-6">
     <div class="panel">
       <p><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time></p>
