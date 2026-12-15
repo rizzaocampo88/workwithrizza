@@ -4,7 +4,7 @@ lang: ja
 title: "#ThePureUnspokenLove"
 category: Non-Tech Updates
 date: 2026-12-15
-description: パンチくんと、サル山を越えて届いた愛に捧げる追悼のメッセージ。
+description: パンチくんとMiyakoshiさん、Shikanoさんへの追悼と感謝。
 image: /blog/images/Waving Macaque at the Zoo.png
 image_alt: >-
   市川市動植物園のニホンザル、パンチくんが中央で手を振り、その両側には愛情を込めて育ててきた飼育員のKosuke MiyakoshiさんとShumpei
