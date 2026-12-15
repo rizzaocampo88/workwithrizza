@@ -60,7 +60,7 @@ content:
             label: Social Sharing Title
             type: string
             options:
-              maxlength: 60
+              maxlength: 30
 
           - name: description
             label: Social Sharing Description
