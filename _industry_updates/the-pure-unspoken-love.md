@@ -5,8 +5,7 @@ title: "#ThePureUnspokenLove"
 category: Non-Tech Updates
 date: 2026-12-15
 description: >-
-  A personal tribute to Punchkun, Miyakoshi and Shikano, and the love that
-  connected people around the world.
+  A tribute to Punchkun and the love that reached beyond Monkey Mountain.
 image: /blog/images/Waving Macaque at the Zoo.png
 image_alt: >-
   Tribute banner featuring Punchkun, the Japanese macaque from Ichikawa City
