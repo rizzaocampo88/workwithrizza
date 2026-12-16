@@ -3,16 +3,16 @@ layout: null
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://sitemaps.org">
-  <url><loc>https://workwithrizza.com/</loc></url>
-  <url><loc>https://workwithrizza.com</loc></url>
-  <url><loc>https://workwithrizza.com</loc></url>
-  <url><loc>https://workwithrizza.com</loc></url>
-  <url><loc>https://workwithrizza.com/blog/</loc></url>
-  <url><loc>https://workwithrizza.com</loc></url>
-  <url><loc>https://workwithrizza.com</loc></url>
-  <url><loc>https://workwithrizza.com</loc></url>
-  <url><loc>https://workwithrizza.com</loc></url>
-  <url><loc>https://workwithrizza.com</loc></url>
+  <url><loc>{{ '/' | absolute_url }}</loc></url>
+  <url><loc>{{ '/portfolio/' | absolute_url }}</loc></url>
+  <url><loc>{{ '/inquire/' | absolute_url }}</loc></url>
+  <url><loc>{{ '/ai-assistant/' | absolute_url }}</loc></url>
+  <url><loc>{{ '/blog/' | absolute_url }}</loc></url>
+  <url><loc>{{ '/privacy-policy/' | absolute_url }}</loc></url>
+  <url><loc>{{ '/terms-of-use/' | absolute_url }}</loc></url>
+  <url><loc>{{ '/web-development/' | absolute_url }}</loc></url>
+  <url><loc>{{ '/technical-local-seo/' | absolute_url }}</loc></url>
+  <url><loc>{{ '/ai-automation/' | absolute_url }}</loc></url>
 {% for post in site.industry_updates %}
   {% unless post.published == false %}
   <url>
