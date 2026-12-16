@@ -2,17 +2,19 @@
 layout: null
 ---
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://sitemaps.org">
-  <url><loc>{{ '/' | absolute_url }}</loc></url>
-  <url><loc>{{ '/portfolio/' | absolute_url }}</loc></url>
-  <url><loc>{{ '/inquire/' | absolute_url }}</loc></url>
-  <url><loc>{{ '/ai-assistant/' | absolute_url }}</loc></url>
-  <url><loc>{{ '/blog/' | absolute_url }}</loc></url>
-  <url><loc>{{ '/privacy-policy/' | absolute_url }}</loc></url>
-  <url><loc>{{ '/terms-of-use/' | absolute_url }}</loc></url>
-  <url><loc>{{ '/web-development/' | absolute_url }}</loc></url>
-  <url><loc>{{ '/technical-local-seo/' | absolute_url }}</loc></url>
-  <url><loc>{{ '/ai-automation/' | absolute_url }}</loc></url>
+{% assign schema_base = "http://www.sitemaps.org" -%}
+{% assign schema_path = "/schemas/sitemap/0.9" -%}
+<urlset xmlns="{{ schema_base | append: schema_path }}">
+  <url><loc>{{ site.url }}/</loc></url>
+  <url><loc>{{ site.url }}/portfolio/</loc></url>
+  <url><loc>{{ site.url }}/inquire/</loc></url>
+  <url><loc>{{ site.url }}/ai-assistant/</loc></url>
+  <url><loc>{{ site.url }}/blog/</loc></url>
+  <url><loc>{{ site.url }}/privacy-policy/</loc></url>
+  <url><loc>{{ site.url }}/terms-of-use/</loc></url>
+  <url><loc>{{ site.url }}/web-development/</loc></url>
+  <url><loc>{{ site.url }}/technical-local-seo/</loc></url>
+  <url><loc>{{ site.url }}/ai-automation/</loc></url>
 {% for post in site.industry_updates %}
   {% unless post.published == false %}
   <url>
