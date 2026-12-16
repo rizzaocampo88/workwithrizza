@@ -1,18 +1,24 @@
 ---
+layout: null
 ---
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://workwithrizza.com/</loc></url>
-  <url><loc>https://workwithrizza.com/portfolio/</loc></url>
-  <url><loc>https://workwithrizza.com/inquire/</loc></url>
-  <url><loc>https://workwithrizza.com/ai-assistant/</loc></url>
-  <url><loc>https://workwithrizza.com/blog/</loc></url>
-  <url><loc>https://workwithrizza.com/privacy-policy/</loc></url>
-  <url><loc>https://workwithrizza.com/terms-of-use/</loc></url>
-  <url><loc>https://workwithrizza.com/web-development/</loc></url>
-  <url><loc>https://workwithrizza.com/technical-local-seo/</loc></url>
-  <url><loc>https://workwithrizza.com/ai-automation/</loc></url>
+<urlset xmlns="http://sitemaps.org">
+  <url><loc>https://workwithrizza.com</loc></url>
+  <url><loc>https://workwithrizza.com</loc></url>
+  <url><loc>https://workwithrizza.com</loc></url>
+  <url><loc>https://workwithrizza.com</loc></url>
+  <url><loc>https://workwithrizza.com</loc></url>
+  <url><loc>https://workwithrizza.com</loc></url>
+  <url><loc>https://workwithrizza.com</loc></url>
+  <url><loc>https://workwithrizza.com</loc></url>
+  <url><loc>https://workwithrizza.com</loc></url>
+  <url><loc>https://workwithrizza.com</loc></url>
 {% for post in site.industry_updates %}
-  <url><loc>{{ post.url | absolute_url | xml_escape }}</loc></url>
+  {% unless post.published == false %}
+  <url>
+    <loc>{{ post.url | absolute_url | xml_escape }}</loc>
+    {% if post.date %}<lastmod>{{ post.date | date_to_xmlschema }}</lastmod>{% endif %}
+  </url>
+  {% endunless %}
 {% endfor %}
 </urlset>
