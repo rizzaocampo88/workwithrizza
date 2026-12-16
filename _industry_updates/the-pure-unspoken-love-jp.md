@@ -316,4 +316,5 @@ open_graph:
 <p>パンチくん、大好きだよ。</p>
 <p>SennyとBostonを探しに行ってくださいね。きっとSennyは、あなたを背中に乗せてくれますよ。:)</p>
 <p>#ThePureUnspokenLove</p>
+<p>日本語訳の監修・修正：Megumi Takashima</p>
 </div></section></div>
