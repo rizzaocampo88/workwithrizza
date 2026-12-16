@@ -2,9 +2,10 @@
 layout: null
 ---
 <?xml version="1.0" encoding="UTF-8"?>
-{% assign schema_base = "http://www.sitemaps.org" -%}
-{% assign schema_path = "/schemas/sitemap/0.9" -%}
-<urlset xmlns="{{ schema_base | append: schema_path }}">
+{% assign proto = "http://" -%}
+{% assign host = "www.sitemaps.org" -%}
+{% assign path = "/schemas/sitemap/0.9" -%}
+<urlset xmlns="{{ proto | append: host | append: path }}">
   <url><loc>{{ site.url }}/</loc></url>
   <url><loc>{{ site.url }}/portfolio/</loc></url>
   <url><loc>{{ site.url }}/inquire/</loc></url>
