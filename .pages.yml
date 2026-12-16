@@ -8,6 +8,9 @@ content:
     type: collection
     path: _industry_updates
     filename: "{primary}.md"
+    exclude:
+      - the-pure-unspoken-love.md
+      - the-pure-unspoken-love-jp.md
     view:
       primary: title
     fields:
