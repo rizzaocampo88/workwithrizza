@@ -55,7 +55,7 @@ Komal Agarwal — LallaMera · [元の動画](https://www.youtube.com/watch?v=cb
 
 新しく生まれた赤ちゃんザルたちに優しく接する姿を見て、飼育員さんたちから受け取った優しさの一部を、パンチが次の世代へとつないでいたのではないかと思わずにはいられませんでした。もしパンチにもっと時間が与えられていたなら、サル山の最も立派なリーダーの一頭になる姿を見てみたかったです。
 
-https://youtube.com/@happstoryofficial · [元の動画](https://www.youtube.com/watch?v=S2SRFJMfitA)
+[https://youtube.com/@happstoryofficial](https://youtube.com/@happstoryofficial) · [元の動画](https://www.youtube.com/watch?v=S2SRFJMfitA)
 
 MiyakoshiさんとShikanoさんの動画について、私が覚えている限りでは、お二人の目標は、パンチがニホンザルの社会のルールを理解し、一頭のニホンザルとして生きていけるようになることでした。それはパンチの世界であって、私たち人間の世界ではありませんでした。
 
@@ -282,7 +282,7 @@ Part 2 — パンチの最高の飼育員、MiyakoshiさんとShikanoさんへ�
 
 ![Miyakoshi, Shikano and Punch](/blog/images/punch-tribute/keepers-punch-edited.webp)
 
-Miyakoshiさん、Shikanoさんとパンチ（AI編集画像、元画像の出典未確認）。
+Miyakoshiさん、Shikanoさんとパンチ（AI編集画像、）。
 
 2018年、私の愛犬であるチワワが初めて母親になりました。難産となり、緊急帝王切開を受けることになりました。
 
@@ -308,7 +308,7 @@ Miyakoshiさん、Shikanoさんとパンチ（AI編集画像、元画像の出�
 
 ![Rizza — personal Facebook post, April 22, 2026 (original screenshot; keeper identification corrected in text).](/blog/images/punch-tribute/personal-1.webp)
 
-Rizza — personal Facebook post, April 22, 2026 (original screenshot; keeper identification corrected in text).
+Rizza — personal Facebook post, April 22, 2026 
 
 2026年4月22日、私は市川市の公式YouTubeチャンネルで公開されたインタビューを、自分のFacebookアカウントでシェアしました。
 
