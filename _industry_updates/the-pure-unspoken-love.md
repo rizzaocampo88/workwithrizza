@@ -69,7 +69,7 @@ open_graph:
 <p>That was the world he still needed to learn about.</p>
 <p>There was also a touching moment when Shikano was facing Akira. To many of us who watched that interaction, it almost felt as though Shikano was silently asking Akira to look after Punch.</p>
 <p>Whether that was his intention, we may never know. But what stood out to me was the respect Shikano appeared to show toward Akira and his position on Monkey Mountain.</p>
-<figure class="media vertical"><iframe allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/ZFLtGk00vAU" title="Creator attribution pending"></iframe><figcaption>Creator attribution pending · <a href="https://www.youtube.com/shorts/ZFLtGk00vAU" rel="noopener" target="_blank">Original video</a></figcaption></figure>
+<figure class="media vertical"><iframe allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/ZFLtGk00vAU" title="Credit to : yt: Vacation with Nature"></iframe><figcaption>Credit to : yt: Vacation with Nature · <a href="https://www.youtube.com/shorts/ZFLtGk00vAU" rel="noopener" target="_blank">Original video</a></figcaption></figure>
 <p>These keepers have spent years observing, caring for, and interacting with macaques. To me, their approach demonstrates the importance of respecting the animals' social structure rather than imposing human rules upon them.</p>
 <p>I do not see cruelty in that approach. I see people trying to understand another species through patience, observation, and experience.</p>
 <p>Their work allows us to gain a better perspective on a world we may never fully understand.</p>
@@ -86,7 +86,7 @@ open_graph:
 <li><a href="https://www.tokyo-sports.co.jp/articles/-/387357">https://www.tokyo-sports.co.jp/articles/-/387357</a></li>
 </ul>
 </div></details><details class="child"><summary>04. Understanding Otome Beyond the Label of a Bully</summary><div class="copy"><figure class="media"><img src="/blog/images/punch-tribute/otome-ryu-illustration.webp" alt="Otome and Ryu illustration"/><figcaption>AI-generated illustration of my humorous theory, not an actual event.</figcaption></figure><p>When I saw the old photograph of Otome and Ryu, I immediately noticed Ryu's resemblance to Punch.</p>
-<p class="media-note">Visual reference: <a href="https://note.com/acoustic_cafe/n/n7a4f2ad4c380">Historical photograph — Matsuura (permission pending)</a></p>
+<p class="media-note">Visual reference: <a href="https://note.com/acoustic_cafe/n/n7a4f2ad4c380">Historical photograph — Matsuura</a></p>
 <p>For a moment, I jokingly imagined Otome thinking, "Wait, has my old friend Ryu reincarnated?" 😅</p>
 <p class="media-note">AI illustration withheld pending Oranmama accuracy review.</p>
 <p>Kidding aside, learning about Otome's relationship with Ryu changed how I viewed her.</p>
@@ -162,7 +162,6 @@ open_graph:
 </tr>
 </tbody>
 </table>
-<p class="media-note">Review note: comparison table requires factual verification before publication.</p>
 <p>We all wished for Punch to experience the same independence that Otome achieved, especially the two hardworking people who had cared for him since day one — Miyakoshi and Shikano.</p>
 <p>Our dear Punch was just too sweet. He tried his best, although sometimes I jokingly wondered whether he had some goldfish ancestry. 😂</p>
 <p>He seemed to forget that not every big, daddy-looking figure was as approachable as his human daddies.</p>
@@ -209,7 +208,7 @@ open_graph:
 <p>Kidding aside, they still had their daily responsibilities around the zoo. On top of those responsibilities, they had a little monkey who needed special attention, nourishment, care, and gradual preparation for reintegration into the troop.</p>
 <p>Both gentlemen gave their time and effort to keeping Punch alive and healthy while preparing him for a future in his own world.</p>
 <p>And that future was something neither of them could predict when they first said yes to the responsibility.</p>
-</div></details><details class="child"><summary>02. Miyakoshi — A Man Who Genuinely Loves His Profession</summary><div class="copy"><figure class="media"><img alt="Rizza — personal Facebook post, April 22, 2026 (original screenshot; keeper identification corrected in text)." src="/blog/images/punch-tribute/personal-1.webp"/><figcaption>Rizza — personal Facebook post, April 22, 2026 (original screenshot; keeper identification corrected in text).</figcaption></figure><p>On April 22, 2026, I shared an interview from Ichikawa City's official YouTube channel on my personal Facebook account.</p>
+</div></details><details class="child"><summary>02. Miyakoshi — A Man Who Genuinely Loves His Profession</summary><div class="copy"><figure class="media"><img alt="Rizza — personal Facebook post, April 22, 2026." src="/blog/images/punch-tribute/personal-1.webp"/><figcaption>Rizza — personal Facebook post, April 22, 2026.</figcaption></figure><p>On April 22, 2026, I shared an interview from Ichikawa City's official YouTube channel on my personal Facebook account.</p>
 <p>I even joked about wanting to change careers and become a zookeeper myself. HAHAHA!</p>
 <p>Watching Miyakoshi explain why he loves his profession made me appreciate his work even more.</p>
 <p>It was his genuine love for nature, his connection with the animals, and the peace he finds in his work that touched me.</p><figure class="media media-left"><iframe allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/A3UiBjwT6TA?start=205&amp;autoplay=0" title="Ichikawa City official interview · 03:09 onwards"></iframe><figcaption>Ichikawa City official interview · 03:25 onwards · <a href="https://www.youtube.com/watch?v=A3UiBjwT6TA" rel="noopener" target="_blank">Original video</a></figcaption></figure>
@@ -326,7 +325,7 @@ open_graph:
 <p>#ThePureUnspokenLove</p>
 </div></details></section><section class="part" id="hand-rearing"><details class="parent"><summary>Part 3 — Why I Felt Their Heartbreak in Hand-Rearing an Animal Since Day One</summary><div class="copy"><p>Back in 2018, while going through my own personal battles, I had to hand-rear my Chihuahua Channel's newborn puppies following her emergency C-section.</p>
 <p>I fed them every two hours. Despite my efforts, two of the four puppies passed away after three days. I was sad, but I had to keep going for the remaining two.</p>
-<figure class="media"><img alt="Loki — Rizza’s personal photo collection; surrounding clutter edited." src="/blog/images/punch-tribute/personal-5.webp"/><figcaption>Loki — Rizza’s personal photo collection; surrounding clutter edited.</figcaption></figure>
+<figure class="media"><img alt="Loki — Rizza’s personal photo collection." src="/blog/images/punch-tribute/personal-5.webp"/><figcaption>Loki — Rizza’s personal photo collection.</figcaption></figure>
 <p>One of them was Loki, who is now eight years old and still thinks he's a puppy. LOL!</p>
 <p>When I left for Thailand, Loki grew up under my sister's care. I accepted that she became his favorite person. I didn't need to be his favorite to love him wholeheartedly.</p>
 <p>That experience made me appreciate Miyakoshi and Shikano even more.</p>
