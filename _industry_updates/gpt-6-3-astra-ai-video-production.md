@@ -22,7 +22,7 @@ open_graph:
       GPT-6.3 Astra official release featuring native audio and video
       understanding for AI creative production.
 ---
-# GPT-6.3 Astra Is Officially Released: What It Means for AI Video Production
+## GPT-6.3 Astra Is Officially Released: What It Means for AI Video Production
 
 OpenAI has officially introduced GPT-6.3 Astra, its latest flagship model featuring native audio and video understanding, improved coding and advanced creative capabilities.
 
