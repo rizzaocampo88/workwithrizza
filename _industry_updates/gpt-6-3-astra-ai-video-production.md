@@ -6,13 +6,21 @@ description: >-
   OpenAI officially releases GPT-6.3 Astra with native audio and video
   understanding. Discover what it means for AI video production, UGC and
   creative workflows.
+image: /blog/images/AI Video Editing Studio.png
 image_alt: >-
   Conceptual illustration of GPT-6.3 Astra analyzing audio, video and creative
   production workflows.
-published: false
+published: true
 punchkun_tribute: false
 comments_enabled: false
 comments_closed: false
+open_graph:
+  - title: GPT-6.3 Astra, Released!
+    description: A new era for AI video and creative production.
+    image: /blog/images/AI Video Editing Studio.png
+    image_alt: >-
+      GPT-6.3 Astra official release featuring native audio and video
+      understanding for AI creative production.
 ---
 # GPT-6.3 Astra Is Officially Released: What It Means for AI Video Production
 
