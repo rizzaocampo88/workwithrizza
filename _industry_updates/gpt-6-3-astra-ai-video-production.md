@@ -1,5 +1,5 @@
 ---
-title: gpt-6-3-astra-ai-video-production
+title: AI & Creative Marketing
 category: Industry Updates
 date: 2026-12-17
 description: >-
