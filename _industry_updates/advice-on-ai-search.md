@@ -9,7 +9,7 @@ image: /blog/images/Technical SEO Workspace in Action.png
 image_alt: >-
   A realistic developer workspace displaying HTML, Markdown and llms.txt files
   alongside AI crawler activity and technical SEO analysis.
-published: false
+published: true
 punchkun_tribute: false
 comments_enabled: false
 comments_closed: false
