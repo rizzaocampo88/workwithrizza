@@ -22,7 +22,7 @@ open_graph:
 ---
 ## Google Removes Conflicting Advice on Markdown and llms.txt for AI Search
 
-**December 21, 2026 | Technical SEO / GEO / LLMO**
+**Technical SEO / GEO / LLMO**
 
 Google has removed a Google Cloud blog post that encouraged the use of Markdown files and llms.txt for AI crawlers, following conflicting guidance with its existing Google Search documentation.
 
