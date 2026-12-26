@@ -37,3 +37,4 @@ While Google officially documents this capability, the exact rollout date and de
 
 - [Search Engine Journal — December 23, 2026](https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/?utm_source=chatgpt.com)
 - [Google Ads Help — Official documentation](https://support.google.com/google-ads/answer/18990798?utm_source=chatgpt.com)
+- **By:** Matt G. Southern
