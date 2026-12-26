@@ -9,7 +9,7 @@ image: /blog/images/Cherry-haired woman explores an AI gallery.png
 image_alt: >-
   AI-generated illustration of a red-haired woman exploring image generation
   options for editorial article banners.
-published: true
+published: false
 punchkun_tribute: false
 comments_enabled: false
 comments_closed: false
