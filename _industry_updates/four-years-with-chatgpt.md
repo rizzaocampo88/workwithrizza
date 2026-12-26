@@ -7,7 +7,7 @@ description: >-
   development, with practical tips and recommendations.
 image: /blog/images/Cherry-red bun at the laptop.png
 image_alt: ChatGPT for professional AI workflow development.
-published: true
+published: false
 punchkun_tribute: false
 comments_enabled: false
 comments_closed: false
