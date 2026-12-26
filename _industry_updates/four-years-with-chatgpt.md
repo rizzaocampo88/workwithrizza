@@ -1,5 +1,5 @@
 ---
-title: Four Years with ChatGPT
+title: AI & Automation
 category: Industry Updates
 date: 2026-12-27
 description: >-
@@ -17,7 +17,7 @@ open_graph:
     image: /blog/images/Cherry-red bun at the laptop.png
     image_alt: ChatGPT for professional AI workflow development.
 ---
-## What I Learned and What Could Improve
+## Four Years with ChatGOT: What I Learned and What Could Improve
 
 I started using ChatGPT when it was publicly released in November 2022. Four years later, it has become an important part of my professional workflow.
 
