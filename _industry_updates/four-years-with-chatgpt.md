@@ -5,6 +5,7 @@ date: 2026-12-27
 description: >-
   My four-year experience with ChatGPT, from article writing to AI workflow
   development, with practical tips and recommendations.
+image: /blog/images/Cherry-red bun at the laptop.png
 image_alt: ChatGPT for professional AI workflow development.
 published: true
 punchkun_tribute: false
@@ -13,6 +14,7 @@ comments_closed: false
 open_graph:
   - title: Four Years with ChatGPT
     description: Discover how ChatGPT became part of my daily workflow.
+    image: /blog/images/Cherry-red bun at the laptop.png
     image_alt: ChatGPT for professional AI workflow development.
 ---
 ## What I Learned and What Could Improve
