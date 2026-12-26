@@ -6,7 +6,7 @@ description: >-
   My three months with Claude AI, exploring custom skills, AI workflow
   automation, human creativity and independent decision-making.
 image: /blog/images/Cherry-red bun at the laptop.png
-published: true
+published: false
 punchkun_tribute: false
 comments_enabled: false
 comments_closed: false
