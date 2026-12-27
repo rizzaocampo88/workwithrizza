@@ -7,7 +7,7 @@ description: >-
   workflow development, practical content strategies and context management.
 image: /blog/images/Cherry-red bun at the laptop.png
 image_alt: ChatGPT for professional AI workflow development.
-published: false
+published: true
 punchkun_tribute: false
 comments_enabled: false
 comments_closed: false
