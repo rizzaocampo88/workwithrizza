@@ -1,5 +1,5 @@
 ---
-title: UGC Video& Compliance
+title: UGC Video & Compliance
 category: Industry Updates
 date: 2027-01-02
 description: >-
